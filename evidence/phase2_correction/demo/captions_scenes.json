@@ -1,0 +1,86 @@
+{
+  "timing_method": "whisperx-attention-words",
+  "words": 35,
+  "audio_duration_s": 23.424,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "دورة الماء عملية طبيعية مستمرة،"
+    },
+    {
+      "start": 4.0,
+      "end": 8.02,
+      "text": "تحدث في الطبيعة تبدأ حين يتبخر،"
+    },
+    {
+      "start": 8.02,
+      "end": 12.12,
+      "text": "الماء من البحار والمحيطات بفعل حرارة،"
+    },
+    {
+      "start": 12.12,
+      "end": 16.06,
+      "text": "الشمس يتكثف بخار الماء في السماء،"
+    },
+    {
+      "start": 16.06,
+      "end": 19.78,
+      "text": "على شكل صحب ثم يسقط المطر،"
+    },
+    {
+      "start": 19.78,
+      "end": 22.86,
+      "text": "على الأرض ويعود الماء إلى البحار."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "evaporation",
+      "kind": "evaporation",
+      "label": "التبخر",
+      "cues": [
+        "يتبخر"
+      ],
+      "start": 0.0,
+      "end": 12.72,
+      "timing_method": "cue"
+    },
+    {
+      "id": "condensation",
+      "kind": "condensation",
+      "label": "التكاثف",
+      "cues": [
+        "يتكثف",
+        "سحب"
+      ],
+      "start": 12.72,
+      "end": 18.6,
+      "timing_method": "cue"
+    },
+    {
+      "id": "precipitation",
+      "kind": "precipitation",
+      "label": "التساقط",
+      "cues": [
+        "مطر",
+        "يسقط"
+      ],
+      "start": 18.6,
+      "end": 20.7,
+      "timing_method": "cue"
+    },
+    {
+      "id": "collection",
+      "kind": "collection",
+      "label": "التجميع",
+      "cues": [
+        "يعود",
+        "البحار"
+      ],
+      "start": 20.7,
+      "end": 23.424,
+      "timing_method": "cue"
+    }
+  ]
+}

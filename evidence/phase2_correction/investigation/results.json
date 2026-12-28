@@ -1,0 +1,839 @@
+{
+  "jobs": [
+    {
+      "id": "b338008ca1324f03badd37533956b1a1",
+      "kind": "probe",
+      "state": "completed",
+      "params": {
+        "asset_id": "11cae9decd6b4aa885f96763caa13b2c"
+      },
+      "result": {
+        "duration_s": 23.424,
+        "format_name": "wav",
+        "size_bytes": 749646,
+        "streams": [
+          {
+            "type": "audio",
+            "codec": "pcm_s16le",
+            "width": null,
+            "height": null,
+            "fps": "0/0",
+            "sample_rate": "16000",
+            "channels": 1
+          }
+        ],
+        "outputs": []
+      },
+      "error_code": null
+    },
+    {
+      "id": "f0fa4525f31845f08df6f8fd8ea364e7",
+      "kind": "render_intro",
+      "state": "completed",
+      "params": {
+        "composition": "SolarSystemScene"
+      },
+      "result": {
+        "composition": "SolarSystemScene",
+        "outputs": [
+          {
+            "asset_id": "2fd913fc68024ea0a111d669cb98cceb",
+            "label": "intro_video",
+            "size_bytes": 55546,
+            "metadata": {
+              "duration_s": 3.0,
+              "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+              "size_bytes": 55546,
+              "streams": [
+                {
+                  "type": "video",
+                  "codec": "h264",
+                  "width": 1920,
+                  "height": 1080,
+                  "fps": "30/1",
+                  "sample_rate": null,
+                  "channels": null
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "error_code": null
+    },
+    {
+      "id": "ca832e266f294d45b90a675f0dc8560c",
+      "kind": "extract_audio",
+      "state": "completed",
+      "params": {
+        "codec": "aac",
+        "bitrate_kbps": 128,
+        "asset_id": "11cae9decd6b4aa885f96763caa13b2c"
+      },
+      "result": {
+        "codec": "aac",
+        "bitrate_kbps": 128,
+        "outputs": [
+          {
+            "asset_id": "b5c34cb548e44cc99b87b30076c4d87f",
+            "label": "extracted_audio",
+            "size_bytes": 368648,
+            "metadata": {
+              "duration_s": 23.424,
+              "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+              "size_bytes": 368648,
+              "streams": [
+                {
+                  "type": "audio",
+                  "codec": "aac",
+                  "width": null,
+                  "height": null,
+                  "fps": "0/0",
+                  "sample_rate": "48000",
+                  "channels": 1
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "error_code": null
+    },
+    {
+      "id": "2cd0f73b07d6443ebf07b786ec5c3fba",
+      "kind": "transcribe",
+      "state": "completed",
+      "params": {
+        "language": "ar",
+        "model": "base",
+        "word_timestamps": true,
+        "asset_id": "b5c34cb548e44cc99b87b30076c4d87f"
+      },
+      "result": {
+        "engine": "WhisperX",
+        "model": "base",
+        "language": "ar",
+        "duration_s": 23.424,
+        "segments": 1,
+        "words": 35,
+        "aligner": "faster-whisper-attention",
+        "aligner_error": "ValueError: The chosen align_model \"jonatasgrosman/wav2vec2-large-xlsr-53-arabic\" could not be found in huggingface (https://huggingface.co/models) or torchaudio (https://pytorch.org/audio/stable/pipelines.html#id14)",
+        "outputs": [
+          {
+            "asset_id": "933a1b76f40044c0806c40de1ce1b882",
+            "label": "transcript_srt",
+            "size_bytes": 387,
+            "metadata": {}
+          },
+          {
+            "asset_id": "c502d9020cbd4d73a577a32cd6838c2d",
+            "label": "transcript_json",
+            "size_bytes": 3997,
+            "metadata": {}
+          }
+        ]
+      },
+      "error_code": null
+    },
+    {
+      "id": "52a65cde90f44603892f574c9666990c",
+      "kind": "render_narrated",
+      "state": "completed",
+      "params": {
+        "title": "The Water Cycle",
+        "language": "ar",
+        "asset_id": "b5c34cb548e44cc99b87b30076c4d87f",
+        "extra_inputs": {
+          "srt": "933a1b76f40044c0806c40de1ce1b882"
+        }
+      },
+      "result": {
+        "title": "The Water Cycle",
+        "language": "ar",
+        "duration_s": 23.424,
+        "captions": 1,
+        "audio": "63e7781dd4e19501ecd9ec16f25afc2fc54ec6ec604c24fc4b72772b0ce65754.m4a",
+        "outputs": [
+          {
+            "asset_id": "494540104246498eb0159cd51c9e5ce6",
+            "label": "narrated_video",
+            "size_bytes": 1622357,
+            "metadata": {
+              "duration_s": 23.936,
+              "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+              "size_bytes": 1622357,
+              "streams": [
+                {
+                  "type": "video",
+                  "codec": "h264",
+                  "width": 1920,
+                  "height": 1080,
+                  "fps": "30/1",
+                  "sample_rate": null,
+                  "channels": null
+                },
+                {
+                  "type": "audio",
+                  "codec": "aac",
+                  "width": null,
+                  "height": null,
+                  "fps": "0/0",
+                  "sample_rate": "48000",
+                  "channels": 2
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "error_code": null
+    },
+    {
+      "id": "1de2b3494475458a81a3f9dad0661809",
+      "kind": "concat",
+      "state": "completed",
+      "params": {
+        "extra_inputs": {
+          "main": "494540104246498eb0159cd51c9e5ce6",
+          "intro": "2fd913fc68024ea0a111d669cb98cceb"
+        }
+      },
+      "result": {
+        "intro": true,
+        "duration_s": 26.933333,
+        "outputs": [
+          {
+            "asset_id": "d604c7e19e0a48118356c48bb4856534",
+            "label": "final_video",
+            "size_bytes": 818023,
+            "metadata": {
+              "duration_s": 26.933333,
+              "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+              "size_bytes": 818023,
+              "streams": [
+                {
+                  "type": "video",
+                  "codec": "h264",
+                  "width": 1920,
+                  "height": 1080,
+                  "fps": "30/1",
+                  "sample_rate": null,
+                  "channels": null
+                },
+                {
+                  "type": "audio",
+                  "codec": "aac",
+                  "width": null,
+                  "height": null,
+                  "fps": "0/0",
+                  "sample_rate": "48000",
+                  "channels": 2
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "error_code": null
+    },
+    {
+      "id": "026bcd1e594f4378ac3b0a4cf203911c",
+      "kind": "validate",
+      "state": "completed",
+      "params": {
+        "asset_id": "d604c7e19e0a48118356c48bb4856534"
+      },
+      "result": {
+        "valid": true,
+        "checked_at": "2026-12-27T02:33:17.352168+00:00",
+        "duration_s": 26.933333,
+        "streams": [
+          {
+            "type": "video",
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": "30/1",
+            "sample_rate": null,
+            "channels": null
+          },
+          {
+            "type": "audio",
+            "codec": "aac",
+            "width": null,
+            "height": null,
+            "fps": "0/0",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "decode_returncode": 0,
+        "problems": [],
+        "outputs": [
+          {
+            "asset_id": "8debc92f6d8e4842a7b0965eb9457bac",
+            "label": "validation_report",
+            "size_bytes": 505,
+            "metadata": {}
+          }
+        ]
+      },
+      "error_code": null
+    }
+  ],
+  "assets": [
+    {
+      "name": "water_cycle_narration.wav",
+      "kind": "audio",
+      "role": "upload",
+      "status": "ready",
+      "size": 749646,
+      "metadata_keys": [
+        "duration_s",
+        "format_name",
+        "size_bytes",
+        "streams"
+      ]
+    },
+    {
+      "name": "media-intro_video.mp4",
+      "kind": "video",
+      "role": "output",
+      "status": "validated",
+      "size": 55546,
+      "metadata_keys": [
+        "duration_s",
+        "format_name",
+        "size_bytes",
+        "streams"
+      ]
+    },
+    {
+      "name": "water_cycle_narration-extracted_audio.m4a",
+      "kind": "audio",
+      "role": "output",
+      "status": "validated",
+      "size": 368648,
+      "metadata_keys": [
+        "duration_s",
+        "format_name",
+        "size_bytes",
+        "streams"
+      ]
+    },
+    {
+      "name": "water_cycle_narration-extracted_audio-transcript_srt.srt",
+      "kind": "subtitle",
+      "role": "output",
+      "status": "validated",
+      "size": 387,
+      "metadata_keys": []
+    },
+    {
+      "name": "water_cycle_narration-extracted_audio-transcript_json.json",
+      "kind": "document",
+      "role": "output",
+      "status": "validated",
+      "size": 3997,
+      "metadata_keys": []
+    },
+    {
+      "name": "water_cycle_narration-extracted_audio-narrated_video.mp4",
+      "kind": "video",
+      "role": "output",
+      "status": "validated",
+      "size": 1622357,
+      "metadata_keys": [
+        "duration_s",
+        "format_name",
+        "size_bytes",
+        "streams"
+      ]
+    },
+    {
+      "name": "media-final_video.mp4",
+      "kind": "video",
+      "role": "output",
+      "status": "validated",
+      "size": 818023,
+      "metadata_keys": [
+        "duration_s",
+        "format_name",
+        "size_bytes",
+        "streams"
+      ]
+    },
+    {
+      "name": "media-final_video-validation_report.json",
+      "kind": "document",
+      "role": "output",
+      "status": "validated",
+      "size": 505,
+      "metadata_keys": []
+    }
+  ],
+  "workflows": [
+    {
+      "title": "The Water Cycle",
+      "source": "ai",
+      "model": "glm-4-plus",
+      "template": "narrated_video",
+      "plan": {
+        "version": 1,
+        "template": "narrated_video",
+        "title": "The Water Cycle",
+        "summary": "A 30-second Arabic educational video about the water cycle with Arabic captions and a 3D intro.",
+        "language": "ar",
+        "include_intro": true,
+        "source_asset_id": "11cae9decd6b4aa885f96763caa13b2c",
+        "nodes": [
+          {
+            "id": "probe",
+            "engine": "ffmpeg",
+            "op": "probe",
+            "params": {},
+            "depends_on": [],
+            "inputs": {
+              "asset": "source"
+            },
+            "estimated_seconds": 5
+          },
+          {
+            "id": "extract_audio",
+            "engine": "ffmpeg",
+            "op": "extract_audio",
+            "params": {
+              "codec": "aac",
+              "bitrate_kbps": 128
+            },
+            "depends_on": [
+              "probe"
+            ],
+            "inputs": {
+              "asset": "source"
+            },
+            "estimated_seconds": 10
+          },
+          {
+            "id": "transcribe",
+            "engine": "whisperx",
+            "op": "transcribe",
+            "params": {
+              "language": "ar",
+              "model": "base",
+              "word_timestamps": true
+            },
+            "depends_on": [
+              "extract_audio"
+            ],
+            "inputs": {
+              "asset": "@extract_audio.0"
+            },
+            "estimated_seconds": 25
+          },
+          {
+            "id": "render_intro",
+            "engine": "remotion",
+            "op": "render_intro",
+            "params": {
+              "composition": "SolarSystemScene"
+            },
+            "depends_on": [],
+            "inputs": {},
+            "estimated_seconds": 20
+          },
+          {
+            "id": "render_narrated",
+            "engine": "remotion",
+            "op": "render_narrated",
+            "params": {
+              "title": "The Water Cycle",
+              "language": "ar"
+            },
+            "depends_on": [
+              "extract_audio",
+              "transcribe"
+            ],
+            "inputs": {
+              "asset": "@extract_audio.0",
+              "srt": "@transcribe.0"
+            },
+            "estimated_seconds": 60
+          },
+          {
+            "id": "concat",
+            "engine": "ffmpeg",
+            "op": "concat",
+            "params": {},
+            "depends_on": [
+              "render_narrated",
+              "render_intro"
+            ],
+            "inputs": {
+              "main": "@render_narrated.0",
+              "intro": "@render_intro.0"
+            },
+            "estimated_seconds": 15
+          },
+          {
+            "id": "validate",
+            "engine": "ffmpeg",
+            "op": "validate",
+            "params": {},
+            "depends_on": [
+              "concat"
+            ],
+            "inputs": {
+              "asset": "@concat.0"
+            },
+            "estimated_seconds": 10
+          }
+        ],
+        "planner": {
+          "source": "ai",
+          "model": "glm-4-plus"
+        }
+      },
+      "nodes": {
+        "probe": {
+          "state": "completed",
+          "job_id": "b338008ca1324f03badd37533956b1a1",
+          "outputs": []
+        },
+        "extract_audio": {
+          "state": "completed",
+          "job_id": "ca832e266f294d45b90a675f0dc8560c",
+          "outputs": [
+            "b5c34cb548e44cc99b87b30076c4d87f"
+          ]
+        },
+        "transcribe": {
+          "state": "completed",
+          "job_id": "2cd0f73b07d6443ebf07b786ec5c3fba",
+          "outputs": [
+            "933a1b76f40044c0806c40de1ce1b882",
+            "c502d9020cbd4d73a577a32cd6838c2d"
+          ]
+        },
+        "render_intro": {
+          "state": "completed",
+          "job_id": "f0fa4525f31845f08df6f8fd8ea364e7",
+          "outputs": [
+            "2fd913fc68024ea0a111d669cb98cceb"
+          ]
+        },
+        "render_narrated": {
+          "state": "completed",
+          "job_id": "52a65cde90f44603892f574c9666990c",
+          "outputs": [
+            "494540104246498eb0159cd51c9e5ce6"
+          ]
+        },
+        "concat": {
+          "state": "completed",
+          "job_id": "1de2b3494475458a81a3f9dad0661809",
+          "outputs": [
+            "d604c7e19e0a48118356c48bb4856534"
+          ]
+        },
+        "validate": {
+          "state": "completed",
+          "job_id": "026bcd1e594f4378ac3b0a4cf203911c",
+          "outputs": [
+            "8debc92f6d8e4842a7b0965eb9457bac"
+          ]
+        }
+      },
+      "state": "completed",
+      "result": {
+        "video_asset_id": "d604c7e19e0a48118356c48bb4856534",
+        "srt_asset_id": "933a1b76f40044c0806c40de1ce1b882",
+        "transcript_asset_id": "c502d9020cbd4d73a577a32cd6838c2d",
+        "validation_asset_id": "8debc92f6d8e4842a7b0965eb9457bac",
+        "validation": {
+          "valid": true,
+          "checked_at": "2026-12-27T02:33:17.352168+00:00",
+          "duration_s": 26.933333,
+          "streams": [
+            {
+              "type": "video",
+              "codec": "h264",
+              "width": 1920,
+              "height": 1080,
+              "fps": "30/1",
+              "sample_rate": null,
+              "channels": null
+            },
+            {
+              "type": "audio",
+              "codec": "aac",
+              "width": null,
+              "height": null,
+              "fps": "0/0",
+              "sample_rate": "48000",
+              "channels": 2
+            }
+          ],
+          "decode_returncode": 0,
+          "problems": [],
+          "outputs": [
+            {
+              "asset_id": "8debc92f6d8e4842a7b0965eb9457bac",
+              "label": "validation_report",
+              "size_bytes": 505,
+              "metadata": {}
+            }
+          ]
+        },
+        "jobs": {
+          "probe": {
+            "job_id": "b338008ca1324f03badd37533956b1a1",
+            "state": "completed"
+          },
+          "extract_audio": {
+            "job_id": "ca832e266f294d45b90a675f0dc8560c",
+            "state": "completed"
+          },
+          "transcribe": {
+            "job_id": "2cd0f73b07d6443ebf07b786ec5c3fba",
+            "state": "completed"
+          },
+          "render_intro": {
+            "job_id": "f0fa4525f31845f08df6f8fd8ea364e7",
+            "state": "completed"
+          },
+          "render_narrated": {
+            "job_id": "52a65cde90f44603892f574c9666990c",
+            "state": "completed"
+          },
+          "concat": {
+            "job_id": "1de2b3494475458a81a3f9dad0661809",
+            "state": "completed"
+          },
+          "validate": {
+            "job_id": "026bcd1e594f4378ac3b0a4cf203911c",
+            "state": "completed"
+          }
+        }
+      }
+    }
+  ],
+  "final_file": {
+    "format_duration_s": 26.933333,
+    "size_bytes": 818023,
+    "video": {
+      "codec": "h264",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "duration_s": 26.933333,
+      "bitrate": 125219
+    },
+    "audio": {
+      "codec": "aac",
+      "duration_s": 23.936,
+      "bitrate": 122708,
+      "channels": 2
+    },
+    "av_mismatch_s": 2.997
+  },
+  "decode": {
+    "returncode": 0,
+    "problems": []
+  },
+  "frame_motion": {
+    "samples": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26
+    ],
+    "consecutive_diffs": [
+      {
+        "from": 4,
+        "to": 6,
+        "mean_abs_diff": 0.091
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "mean_abs_diff": 0.084
+      },
+      {
+        "from": 8,
+        "to": 10,
+        "mean_abs_diff": 0.084
+      },
+      {
+        "from": 10,
+        "to": 12,
+        "mean_abs_diff": 0.39
+      },
+      {
+        "from": 12,
+        "to": 14,
+        "mean_abs_diff": 0.078
+      },
+      {
+        "from": 14,
+        "to": 16,
+        "mean_abs_diff": 0.074
+      },
+      {
+        "from": 16,
+        "to": 18,
+        "mean_abs_diff": 0.072
+      },
+      {
+        "from": 18,
+        "to": 20,
+        "mean_abs_diff": 0.147
+      },
+      {
+        "from": 20,
+        "to": 22,
+        "mean_abs_diff": 0.065
+      },
+      {
+        "from": 22,
+        "to": 24,
+        "mean_abs_diff": 0.06
+      },
+      {
+        "from": 24,
+        "to": 26,
+        "mean_abs_diff": 0.06
+      }
+    ],
+    "max_diff": 0.39
+  },
+  "whisperx_replay": {
+    "returncode": 0,
+    "stdout_tail": "e-xlsr-53-arabic' is the correct path to a directory containing a preprocessor_config.json file\nError loading model from huggingface, check https://huggingface.co/models for finetuned wav2vec2.0 models\n{\"ok\": true, \"language\": \"ar\", \"segments\": 1, \"words\": 35, \"aligner\": \"faster-whisper-attention\"}\n",
+    "language": "ar",
+    "segments": 1,
+    "words": 35,
+    "aligner": "faster-whisper-attention",
+    "aligner_error": "ValueError: The chosen align_model \"jonatasgrosman/wav2vec2-large-xlsr-53-arabic\" could not be found in huggingface (https://huggingface.co/models) or torchaudio (https://pytorch.org/audio/stable/pipelines.html#id14)",
+    "first_words": [
+      {
+        "start": 0.0,
+        "end": 0.62,
+        "word": "\u062f\u0648\u0631\u0629"
+      },
+      {
+        "start": 0.62,
+        "end": 1.08,
+        "word": "\u0627\u0644\u0645\u0627\u0621"
+      },
+      {
+        "start": 1.08,
+        "end": 1.86,
+        "word": "\u0639\u0645\u0644\u064a\u0629"
+      },
+      {
+        "start": 1.86,
+        "end": 2.9,
+        "word": "\u0637\u0628\u064a\u0639\u064a\u0629"
+      },
+      {
+        "start": 2.9,
+        "end": 3.96,
+        "word": "\u0645\u0633\u062a\u0645\u0631\u0629"
+      },
+      {
+        "start": 3.96,
+        "end": 4.76,
+        "word": "\u062a\u062d\u062f\u062b"
+      },
+      {
+        "start": 4.76,
+        "end": 5.04,
+        "word": "\u0641\u064a"
+      },
+      {
+        "start": 5.04,
+        "end": 5.76,
+        "word": "\u0627\u0644\u0637\u0628\u064a\u0639\u0629"
+      },
+      {
+        "start": 5.76,
+        "end": 6.84,
+        "word": "\u062a\u0628\u062f\u0623"
+      },
+      {
+        "start": 6.84,
+        "end": 7.32,
+        "word": "\u062d\u064a\u0646"
+      }
+    ],
+    "srt_bytes": 387
+  },
+  "source_analysis": {
+    "composition_has_scenes": false,
+    "composition_visuals": "title + one caption (segments.find())",
+    "planner_has_scenes": false,
+    "planner_render_params": "title, language only",
+    "adapter_passes_scenes_or_words": false
+  },
+  "dataflow": {
+    "plan_nodes": [
+      "probe",
+      "extract_audio",
+      "transcribe",
+      "render_intro",
+      "render_narrated",
+      "concat",
+      "validate"
+    ],
+    "plan_has_scenes": false,
+    "transcribe_result": {
+      "engine": "WhisperX",
+      "model": "base",
+      "language": "ar",
+      "duration_s": 23.424,
+      "segments": 1,
+      "words": 35,
+      "aligner": "faster-whisper-attention",
+      "aligner_error": "ValueError: The chosen align_model \"jonatasgrosman/wav2vec2-large-xlsr-53-arabic\" could not be found in huggingface (https://huggingface.co/models) or torchaudio (https://pytorch.org/audio/stable/pipelines.html#id14)",
+      "outputs": [
+        {
+          "asset_id": "933a1b76f40044c0806c40de1ce1b882",
+          "label": "transcript_srt",
+          "size_bytes": 387,
+          "metadata": {}
+        },
+        {
+          "asset_id": "c502d9020cbd4d73a577a32cd6838c2d",
+          "label": "transcript_json",
+          "size_bytes": 3997,
+          "metadata": {}
+        }
+      ]
+    },
+    "render_narrated_params": {
+      "title": "The Water Cycle",
+      "language": "ar",
+      "asset_id": "b5c34cb548e44cc99b87b30076c4d87f",
+      "extra_inputs": {
+        "srt": "933a1b76f40044c0806c40de1ce1b882"
+      }
+    },
+    "render_narrated_result": {
+      "title": "The Water Cycle",
+      "language": "ar",
+      "duration_s": 23.424,
+      "captions": 1,
+      "audio": "63e7781dd4e19501ecd9ec16f25afc2fc54ec6ec604c24fc4b72772b0ce65754.m4a"
+    }
+  }
+}

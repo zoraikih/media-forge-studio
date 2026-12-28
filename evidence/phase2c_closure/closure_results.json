@@ -1,0 +1,280 @@
+{
+  "environment": {
+    "database": "PostgreSQL (pgserver)",
+    "api": "uvicorn",
+    "worker": "python -m app.worker",
+    "auth": "token + admin session",
+    "python": "3.12.16",
+    "node": "24.23.0"
+  },
+  "orders": {
+    "O1_refusals": [
+      {
+        "prompt": "Make an explainer about the solar system",
+        "status": 422,
+        "code": "domain_not_planned"
+      },
+      {
+        "prompt": "فيديو عن الطبخ",
+        "status": 422,
+        "code": "domain_not_planned"
+      },
+      {
+        "prompt": "A video about quantum computing",
+        "status": 422,
+        "code": "domain_not_planned"
+      },
+      {
+        "prompt": "Football highlights reel",
+        "status": 422,
+        "code": "domain_not_planned"
+      },
+      {
+        "prompt": "City timelapse montage",
+        "status": 422,
+        "code": "domain_not_planned"
+      }
+    ],
+    "O1_refused_count": 5,
+    "O2_lexicon_corrections": [
+      {
+        "index": 25,
+        "from": "صحب",
+        "to": "سحب",
+        "start": 16.98,
+        "end": 17.54
+      }
+    ],
+    "O2_review": {
+      "threshold": 0.72,
+      "needs_review": [],
+      "reviewed_by": null
+    },
+    "O3_loudness_concat": {
+      "measured": true,
+      "integrated_lufs": -22.3,
+      "true_peak_dbfs": -7.7
+    },
+    "O3_determinism": {
+      "frames_equal": true,
+      "checked": true,
+      "frame": 90,
+      "sha256_1": "60c7e88511addf13",
+      "sha256_2": "60c7e88511addf13"
+    },
+    "O3_render_seconds": 69.464,
+    "O3_ledger": {
+      "nodes": {
+        "probe": 0.07,
+        "extract_audio": 0.571,
+        "transcribe": 17.411,
+        "render_intro": 31.706,
+        "render_narrated": 78.282,
+        "concat": 25.954,
+        "validate": 5.265
+      },
+      "total_seconds": 159.259,
+      "estimated_cost_usd": 0.0054
+    },
+    "O4_negative_control": {
+      "failed_gates": [
+        "video_bitrate",
+        "av_duration_alignment",
+        "caption_count",
+        "required_scenes",
+        "scene_timing",
+        "frame_variation"
+      ],
+      "failed_count": 6,
+      "gate_total": 23,
+      "sample": "final_video.mp4"
+    }
+  },
+  "workflow": {
+    "id": "1f929912a5c24e3ea430999713525e32",
+    "state": "completed",
+    "source": "ai",
+    "model": "glm-4-plus",
+    "scene_pack": {
+      "id": "water_cycle",
+      "version": "1.1.0"
+    },
+    "plan_scenes": [
+      "evaporation",
+      "condensation",
+      "precipitation",
+      "collection"
+    ]
+  },
+  "stages": {
+    "probe": {
+      "state": "completed",
+      "runtime_seconds": 0.07,
+      "error_code": null
+    },
+    "extract_audio": {
+      "state": "completed",
+      "runtime_seconds": 0.571,
+      "error_code": null
+    },
+    "transcribe": {
+      "state": "completed",
+      "runtime_seconds": 17.411,
+      "error_code": null
+    },
+    "render_intro": {
+      "state": "completed",
+      "runtime_seconds": 31.706,
+      "error_code": null
+    },
+    "render_narrated": {
+      "state": "completed",
+      "runtime_seconds": 78.282,
+      "error_code": null
+    },
+    "concat": {
+      "state": "completed",
+      "runtime_seconds": 25.954,
+      "error_code": null
+    },
+    "validate": {
+      "state": "completed",
+      "runtime_seconds": 5.265,
+      "error_code": null
+    }
+  },
+  "captions": {
+    "count": 6,
+    "timing_method": "whisperx-attention-words",
+    "needs_review": 0,
+    "confidences": [
+      0.925,
+      0.889,
+      0.949,
+      0.953,
+      0.877,
+      0.947
+    ]
+  },
+  "scenes": [
+    {
+      "id": "evaporation",
+      "start": 0.0,
+      "end": 12.72,
+      "timing_method": "cue"
+    },
+    {
+      "id": "condensation",
+      "start": 12.72,
+      "end": 18.6,
+      "timing_method": "cue"
+    },
+    {
+      "id": "precipitation",
+      "start": 18.6,
+      "end": 20.7,
+      "timing_method": "cue"
+    },
+    {
+      "id": "collection",
+      "start": 20.7,
+      "end": 23.424,
+      "timing_method": "cue"
+    }
+  ],
+  "deliverable": {
+    "video_bytes": 3478545,
+    "video_duration_s": 26.433333,
+    "audio_duration_s": 26.422,
+    "av_diff_s": 0.011,
+    "video_bitrate": 902322,
+    "audio_bitrate": 141164,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "bit_rate": "902322"
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "width": null,
+        "height": null,
+        "bit_rate": "141164"
+      }
+    ],
+    "decode_returncode": 0,
+    "validation_valid": true,
+    "failed_gates": [],
+    "gate_total": 23,
+    "loudness": "I=-22.3 LUFS (target -23.0 ± 3.0), peak=-7.7 dBFS (max -1.0)"
+  },
+  "scene_frames": {
+    "evaporation": {
+      "second": 9.36,
+      "kind": "evaporation",
+      "label": "التبخر",
+      "stddev": [
+        32.9,
+        27.4,
+        19.3
+      ]
+    },
+    "condensation": {
+      "second": 18.66,
+      "kind": "condensation",
+      "label": "التكاثف",
+      "stddev": [
+        53.9,
+        50.7,
+        49.2
+      ]
+    },
+    "precipitation": {
+      "second": 22.65,
+      "kind": "precipitation",
+      "label": "التساقط",
+      "stddev": [
+        20.0,
+        23.1,
+        22.2
+      ]
+    },
+    "collection": {
+      "second": 25.06,
+      "kind": "collection",
+      "label": "التجميع",
+      "stddev": [
+        7.9,
+        17.5,
+        15.7
+      ]
+    }
+  },
+  "screenshots": [
+    {
+      "file": "command_center_1280x900.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2c#/command",
+      "bytes": 5289
+    },
+    {
+      "file": "workflow_proposed_1280x900.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2c#/workflows/1f929912a5c24e3ea430999713525e32",
+      "bytes": 112746
+    },
+    {
+      "file": "workflow_completed_1280x900.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2c#/workflows/1f929912a5c24e3ea430999713525e32",
+      "bytes": 112746
+    },
+    {
+      "file": "workflow_completed_tablet_768x1024.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2c#/workflows/1f929912a5c24e3ea430999713525e32",
+      "bytes": 4465
+    }
+  ],
+  "verdict": true,
+  "asr_lexicon_clean": true
+}

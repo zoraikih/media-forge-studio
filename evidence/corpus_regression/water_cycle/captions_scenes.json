@@ -1,0 +1,120 @@
+{
+  "timing_method": "whisperx-attention-words",
+  "words": 35,
+  "audio_duration_s": 23.424,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "دورة الماء عملية طبيعية مستمرة،",
+      "confidence": 0.925,
+      "needs_review": false
+    },
+    {
+      "start": 4.0,
+      "end": 8.02,
+      "text": "تحدث في الطبيعة تبدأ حين يتبخر،",
+      "confidence": 0.889,
+      "needs_review": false
+    },
+    {
+      "start": 8.02,
+      "end": 12.12,
+      "text": "الماء من البحار والمحيطات بفعل حرارة،",
+      "confidence": 0.949,
+      "needs_review": false
+    },
+    {
+      "start": 12.12,
+      "end": 16.06,
+      "text": "الشمس يتكثف بخار الماء في السماء،",
+      "confidence": 0.953,
+      "needs_review": false
+    },
+    {
+      "start": 16.06,
+      "end": 19.78,
+      "text": "على شكل سحب ثم يسقط المطر،",
+      "confidence": 0.877,
+      "needs_review": false
+    },
+    {
+      "start": 19.78,
+      "end": 22.86,
+      "text": "على الأرض ويعود الماء إلى البحار.",
+      "confidence": 0.947,
+      "needs_review": false
+    }
+  ],
+  "scenes": [
+    {
+      "id": "evaporation",
+      "kind": "evaporation",
+      "label": "التبخر",
+      "cues": [
+        "يتبخر"
+      ],
+      "start": 0.0,
+      "end": 12.72,
+      "timing_method": "cue"
+    },
+    {
+      "id": "condensation",
+      "kind": "condensation",
+      "label": "التكاثف",
+      "cues": [
+        "يتكثف",
+        "سحب"
+      ],
+      "start": 12.72,
+      "end": 18.6,
+      "timing_method": "cue"
+    },
+    {
+      "id": "precipitation",
+      "kind": "precipitation",
+      "label": "التساقط",
+      "cues": [
+        "مطر",
+        "يسقط"
+      ],
+      "start": 18.6,
+      "end": 20.7,
+      "timing_method": "cue"
+    },
+    {
+      "id": "collection",
+      "kind": "collection",
+      "label": "التجميع",
+      "cues": [
+        "يعود",
+        "البحار"
+      ],
+      "start": 20.7,
+      "end": 23.424,
+      "timing_method": "cue"
+    }
+  ],
+  "render_seconds": 73.314,
+  "determinism": {
+    "frames_equal": true,
+    "checked": true,
+    "frame": 90,
+    "sha256_1": "60c7e88511addf13",
+    "sha256_2": "60c7e88511addf13"
+  },
+  "review": {
+    "threshold": 0.72,
+    "needs_review": [],
+    "reviewed_by": null
+  },
+  "lexicon_corrections": [
+    {
+      "index": 25,
+      "from": "صحب",
+      "to": "سحب",
+      "start": 16.98,
+      "end": 17.54
+    }
+  ]
+}

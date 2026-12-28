@@ -1,0 +1,27 @@
+[
+  {
+    "prompt": "How to cook pasta perfectly",
+    "status": 422,
+    "code": "domain_not_planned"
+  },
+  {
+    "prompt": "فيديو عن الطبخ",
+    "status": 422,
+    "code": "domain_not_planned"
+  },
+  {
+    "prompt": "Quantum computing introduction",
+    "status": 422,
+    "code": "domain_not_planned"
+  },
+  {
+    "prompt": "Football match highlights reel",
+    "status": 422,
+    "code": "domain_not_planned"
+  },
+  {
+    "prompt": "City timelapse montage",
+    "status": 422,
+    "code": "domain_not_planned"
+  }
+]

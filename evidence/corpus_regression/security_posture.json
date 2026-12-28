@@ -1,0 +1,16 @@
+{
+  "api_version": "v1",
+  "app_version": "0.2.0",
+  "auth_mode": "token",
+  "upload_max_bytes": 524288000,
+  "project_quota_bytes": 5368709120,
+  "job_runner_enabled": false,
+  "engines": 6,
+  "skills": 9,
+  "rate_limit_enabled": true,
+  "rate_limit_requests": 120,
+  "rate_limit_window_seconds": 60,
+  "malware_scan_mode": "if_available",
+  "oidc_enabled": false,
+  "signed_url_backend": "local"
+}

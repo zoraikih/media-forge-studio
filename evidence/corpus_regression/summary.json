@@ -1,0 +1,84 @@
+{
+  "segments": 5,
+  "completed": 5,
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "domains": [
+    "photosynthesis",
+    "rock_cycle",
+    "solar_system",
+    "states_of_matter",
+    "water_cycle"
+  ],
+  "all_gates_green": true,
+  "o1_refused": 5,
+  "negatives": {
+    "water_cycle": {
+      "defect": "audio_stripped",
+      "failed": [
+        "audio_stream",
+        "audio_codec",
+        "av_duration_alignment",
+        "scene_timing"
+      ],
+      "total": 23,
+      "valid": false
+    },
+    "solar_system": {
+      "defect": "av_mismatch",
+      "failed": [
+        "av_duration_alignment",
+        "scene_timing",
+        "loudness_ebu_r128"
+      ],
+      "total": 23,
+      "valid": false
+    },
+    "photosynthesis": {
+      "defect": "captions_removed",
+      "failed": [
+        "caption_count",
+        "caption_timing",
+        "caption_language",
+        "caption_rendering"
+      ],
+      "total": 23,
+      "valid": false
+    },
+    "rock_cycle": {
+      "defect": "static_card",
+      "failed": [
+        "video_bitrate",
+        "frame_variation"
+      ],
+      "total": 23,
+      "valid": false
+    },
+    "states_of_matter": {
+      "defect": "wrong_caption_language",
+      "failed": [
+        "caption_language"
+      ],
+      "total": 23,
+      "valid": false
+    }
+  },
+  "security_posture": {
+    "api_version": "v1",
+    "app_version": "0.2.0",
+    "auth_mode": "token",
+    "upload_max_bytes": 524288000,
+    "project_quota_bytes": 5368709120,
+    "job_runner_enabled": false,
+    "engines": 6,
+    "skills": 9,
+    "rate_limit_enabled": true,
+    "rate_limit_requests": 120,
+    "rate_limit_window_seconds": 60,
+    "malware_scan_mode": "if_available",
+    "oidc_enabled": false,
+    "signed_url_backend": "local"
+  }
+}

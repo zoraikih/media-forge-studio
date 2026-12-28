@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/z/my-project/media-forge/backend/../venvs/backend/bin/python
+cachedir: .pytest_cache
+rootdir: /home/z
+configfile: pyproject.toml
+plugins: huggingface_hub-2.8.0, anyio-4.16.0
+collecting ... collected 23 items
+
+tests/test_security_o5.py::test_token_bucket_allows_burst_then_refills PASSED [  4%]
+tests/test_security_o5.py::test_rate_limit_middleware_returns_429_with_headers PASSED [  8%]
+tests/test_security_o5.py::test_exempt_paths_are_not_rate_limited PASSED [ 13%]
+tests/test_security_o5.py::test_rate_limit_is_off_by_default_and_meta_reports_it PASSED [ 17%]
+tests/test_security_o5.py::test_prod_refuses_to_boot_without_the_minimum PASSED [ 21%]
+tests/test_security_o5.py::test_oidc_valid_token_is_accepted_and_role_mapped PASSED [ 26%]
+tests/test_security_o5.py::test_oidc_rejects_bad_audience_expiry_and_tampering PASSED [ 30%]
+tests/test_security_o5.py::test_oidc_mode_does_not_fall_back_to_the_static_token PASSED [ 34%]
+tests/test_security_o5.py::test_oidc_federation_alongside_local_tokens PASSED [ 39%]
+tests/test_security_o5.py::test_clamd_instream_protocol_clean_and_infected PASSED [ 43%]
+tests/test_security_o5.py::test_clamd_unreachable_is_reported_not_guessed PASSED [ 47%]
+tests/test_security_o5.py::test_heuristic_flags_embedded_executable_payload PASSED [ 52%]
+tests/test_security_o5.py::test_upload_rejected_when_infected PASSED     [ 56%]
+tests/test_security_o5.py::test_upload_records_the_scan_it_actually_performed PASSED [ 60%]
+tests/test_security_o5.py::test_required_mode_fails_closed_without_an_engine PASSED [ 65%]
+tests/test_security_o5.py::test_off_mode_allows_and_records_off PASSED   [ 69%]
+tests/test_security_o5.py::test_scan_policy_is_observable PASSED         [ 73%]
+tests/test_security_o5.py::test_local_signed_url_downloads_without_credentials PASSED [ 78%]
+tests/test_security_o5.py::test_local_signed_url_rejects_tampering_expiry_and_scope PASSED [ 82%]
+tests/test_security_o5.py::test_signed_url_expiry_is_bounded PASSED      [ 86%]
+tests/test_security_o5.py::test_signed_url_requires_configuration_or_credentials PASSED [ 91%]
+tests/test_security_o5.py::test_s3_presigned_url_is_sigv4_and_downloads PASSED [ 95%]
+tests/test_security_o5.py::test_s3_presign_rejects_out_of_range_expiry PASSED [100%]
+
+============================== 23 passed in 6.98s ==============================

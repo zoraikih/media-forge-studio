@@ -1,0 +1,130 @@
+{
+  "valid": true,
+  "checked_at": "2026-12-28T06:13:31.805566+00:00",
+  "duration_s": 27.066667,
+  "audio_duration_s": 27.065,
+  "video_bitrate": 1216283,
+  "captions": 8,
+  "scenes": [
+    "magma_cooling",
+    "sediment_layering"
+  ],
+  "coverage": 0.888,
+  "checks": [
+    {
+      "check": "video_stream",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "check": "audio_stream",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "check": "video_codec",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "check": "audio_codec",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "check": "resolution",
+      "ok": true,
+      "detail": "1920x1080"
+    },
+    {
+      "check": "fps",
+      "ok": true,
+      "detail": "30/1"
+    },
+    {
+      "check": "pix_fmt",
+      "ok": true,
+      "detail": "yuv420p"
+    },
+    {
+      "check": "video_bitrate",
+      "ok": true,
+      "detail": "1216283 bps (min 500000)"
+    },
+    {
+      "check": "full_decode",
+      "ok": true,
+      "detail": "rc 0, problems []"
+    },
+    {
+      "check": "av_duration_alignment",
+      "ok": true,
+      "detail": "video 27.067s, audio 27.065s, tolerance 0.15s"
+    },
+    {
+      "check": "caption_count",
+      "ok": true,
+      "detail": "8 cues (min 5)"
+    },
+    {
+      "check": "caption_timing",
+      "ok": true,
+      "detail": "monotonic=True, within_duration=True"
+    },
+    {
+      "check": "caption_language",
+      "ok": true,
+      "detail": "expected=en, cues=8, en_present=True, ar_present=False"
+    },
+    {
+      "check": "render_time_recorded",
+      "ok": true,
+      "detail": "render_seconds=60.765"
+    },
+    {
+      "check": "render_determinism",
+      "ok": true,
+      "detail": "checked=True, frames_equal=True"
+    },
+    {
+      "check": "caption_confidence_recorded",
+      "ok": true,
+      "detail": "threshold=0.72, captions=8, needs_review_count=0"
+    },
+    {
+      "check": "required_scenes",
+      "ok": true,
+      "detail": "kinds=['magma_cooling', 'sediment_layering'], required=['magma_cooling', 'sediment_layering']"
+    },
+    {
+      "check": "scene_timing",
+      "ok": true,
+      "detail": "coverage=0.89, in_bounds=True"
+    },
+    {
+      "check": "frame_variation",
+      "ok": true,
+      "detail": "max mean abs diff 9.432"
+    },
+    {
+      "check": "caption_rendering",
+      "ok": true,
+      "detail": "caption-area stddev 8.58"
+    },
+    {
+      "check": "caption_font",
+      "ok": true,
+      "detail": "en caption font available"
+    },
+    {
+      "check": "loudness_ebu_r128",
+      "ok": true,
+      "detail": "I=-22.2 LUFS (target -23.0 ± 3.0), peak=-5.4 dBFS (max -1.0)"
+    },
+    {
+      "check": "artifact_integrity",
+      "ok": true,
+      "detail": "4628247 bytes, sha256 033c1660d832ccc1..."
+    }
+  ]
+}

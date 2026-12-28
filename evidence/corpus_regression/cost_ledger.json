@@ -1,0 +1,200 @@
+{
+  "reference_rate": {
+    "cpu_cost_usd_per_hour": 0.122,
+    "source": "documented reference rate (2 vCPU / 4.1 GiB, no GPU); only the USD figure is a reference rate, seconds are measured"
+  },
+  "segments": [
+    {
+      "domain": "photosynthesis",
+      "language": "en",
+      "scene_pack": "photosynthesis",
+      "video_seconds": 27.5,
+      "av_diff_s": 0.02,
+      "video_bitrate_bps": 1366348,
+      "captions": 7,
+      "caption_confidence_min": 0.983,
+      "scenes": [
+        {
+          "id": "light_absorption",
+          "timing_method": "cue"
+        },
+        {
+          "id": "gas_exchange",
+          "timing_method": "cue"
+        }
+      ],
+      "gates_total": 23,
+      "gates_failed": [],
+      "workflow_seconds": 137.664,
+      "estimated_cost_usd": 0.0047,
+      "negative_control": {
+        "defect": "captions_removed",
+        "failed": [
+          "caption_count",
+          "caption_timing",
+          "caption_language",
+          "caption_rendering"
+        ],
+        "total": 23,
+        "valid": false
+      }
+    },
+    {
+      "domain": "rock_cycle",
+      "language": "en",
+      "scene_pack": "rock_cycle",
+      "video_seconds": 27.067,
+      "av_diff_s": 0.002,
+      "video_bitrate_bps": 1216283,
+      "captions": 8,
+      "caption_confidence_min": 0.977,
+      "scenes": [
+        {
+          "id": "magma_cooling",
+          "timing_method": "cue"
+        },
+        {
+          "id": "sediment_layering",
+          "timing_method": "cue"
+        }
+      ],
+      "gates_total": 23,
+      "gates_failed": [],
+      "workflow_seconds": 137.689,
+      "estimated_cost_usd": 0.0047,
+      "negative_control": {
+        "defect": "static_card",
+        "failed": [
+          "video_bitrate",
+          "frame_variation"
+        ],
+        "total": 23,
+        "valid": false
+      }
+    },
+    {
+      "domain": "solar_system",
+      "language": "ar",
+      "scene_pack": "solar_system",
+      "video_seconds": 27.567,
+      "av_diff_s": 0.002,
+      "video_bitrate_bps": 1148267,
+      "captions": 7,
+      "caption_confidence_min": 0.896,
+      "scenes": [
+        {
+          "id": "orbit",
+          "timing_method": "cue"
+        },
+        {
+          "id": "rotation",
+          "timing_method": "cue"
+        }
+      ],
+      "gates_total": 23,
+      "gates_failed": [],
+      "workflow_seconds": 136.813,
+      "estimated_cost_usd": 0.0046,
+      "negative_control": {
+        "defect": "av_mismatch",
+        "failed": [
+          "av_duration_alignment",
+          "scene_timing",
+          "loudness_ebu_r128"
+        ],
+        "total": 23,
+        "valid": false
+      }
+    },
+    {
+      "domain": "states_of_matter",
+      "language": "ar",
+      "scene_pack": "states_of_matter",
+      "video_seconds": 27.667,
+      "av_diff_s": 0.002,
+      "video_bitrate_bps": 1725143,
+      "captions": 7,
+      "caption_confidence_min": 0.907,
+      "scenes": [
+        {
+          "id": "solid_lattice",
+          "timing_method": "cue"
+        },
+        {
+          "id": "gas_expansion",
+          "timing_method": "cue"
+        }
+      ],
+      "gates_total": 23,
+      "gates_failed": [],
+      "workflow_seconds": 204.337,
+      "estimated_cost_usd": 0.0069,
+      "negative_control": {
+        "defect": "wrong_caption_language",
+        "failed": [
+          "caption_language"
+        ],
+        "total": 23,
+        "valid": false
+      }
+    },
+    {
+      "domain": "water_cycle",
+      "language": "ar",
+      "scene_pack": "water_cycle",
+      "video_seconds": 26.433,
+      "av_diff_s": 0.011,
+      "video_bitrate_bps": 904052,
+      "captions": 6,
+      "caption_confidence_min": 0.877,
+      "scenes": [
+        {
+          "id": "evaporation",
+          "timing_method": "cue"
+        },
+        {
+          "id": "condensation",
+          "timing_method": "cue"
+        },
+        {
+          "id": "precipitation",
+          "timing_method": "cue"
+        },
+        {
+          "id": "collection",
+          "timing_method": "cue"
+        }
+      ],
+      "gates_total": 23,
+      "gates_failed": [],
+      "workflow_seconds": 167.657,
+      "estimated_cost_usd": 0.0057,
+      "negative_control": {
+        "defect": "audio_stripped",
+        "failed": [
+          "audio_stream",
+          "audio_codec",
+          "av_duration_alignment",
+          "scene_timing"
+        ],
+        "total": 23,
+        "valid": false
+      }
+    }
+  ],
+  "totals": {
+    "segments": 5,
+    "delivered_seconds": 136.234,
+    "delivered_minutes": 2.271,
+    "workflow_seconds": 784.16,
+    "workflow_minutes": 13.069,
+    "estimated_cost_usd": 0.0266
+  },
+  "per_delivered_minute": {
+    "workflow_seconds": 345.36,
+    "estimated_cost_usd": 0.011715
+  },
+  "all_gates_green": true,
+  "negative_controls_caught": 5,
+  "negative_controls_total": 5
+}

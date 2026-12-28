@@ -1,0 +1,37 @@
+{
+  "water_cycle": {
+    "language": "ar",
+    "seconds": 23.424,
+    "bytes": 749646,
+    "source": "reused demo narration (TTS, 16 kHz)",
+    "text": null
+  },
+  "photosynthesis": {
+    "language": "en",
+    "seconds": 24.48,
+    "bytes": 783438,
+    "source": "kept from a previous run (TTS, 16 kHz mono)",
+    "text": "Photosynthesis is how a plant makes its own food. First, the leaf absorbs sunlight and turns it into energy. Then the plant takes in carbon dioxide and releases oxygen into the air. Finally, the leaf produces sugar that feeds the whole plant."
+  },
+  "solar_system": {
+    "language": "ar",
+    "seconds": 24.564,
+    "bytes": 786126,
+    "source": "gTTS per sentence + 0.5 s gap, 16 kHz mono",
+    "text": "المجموعة الشمسية مجموعة من الكواكب تدور حول الشمس. الكواكب تتحرك في مدارات ثابتة بسبب جاذبية الشمس. الأرض تدور حول نفسها مرة واحدة كل يوم. هذا الدوران يسبب التعاقب بين الليل والنهار."
+  },
+  "rock_cycle": {
+    "language": "en",
+    "seconds": 24.04,
+    "bytes": 769358,
+    "source": "kept from a previous run (TTS, 16 kHz mono)",
+    "text": "The rock cycle describes how rocks change over millions of years. Deep underground, magma cools and hardens into solid rock. On the surface, wind and water break rocks into small pieces of sediment. Over time, layers of sediment press together and become new rock."
+  },
+  "states_of_matter": {
+    "language": "ar",
+    "seconds": 24.636,
+    "bytes": 788430,
+    "source": "gTTS per sentence + 0.5 s gap, 16 kHz mono",
+    "text": "المادة توجد في الطبيعة في حالات مختلفة. في الحالة الصلبة تكون الجزيئات مرتبة في مواقع ثابتة. وفي الحالة الغازية تتحرك الجزيئات بحرية وتملأ الحيز. ومن الحرارة تتحول المادة من حالة إلى أخرى."
+  }
+}

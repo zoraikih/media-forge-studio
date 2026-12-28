@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEDIA FORGE — من تعليق صوتي إلى فيديو مُتحقَّق</title>
+<meta name="description" content="MEDIA FORGE: خط إنتاج وسائط بمساعدة الذكاء الاصطناعي في المتصفح — تعليق صوتي يتحول إلى سير عمل مُخطط، ثم إلى فيديو حقيقي يجتاز 23 باباً من بوابات الجودة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;700&family=Noto+Sans+Arabic:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="logo">MF</span>
+    <div>
+      <h1>MEDIA FORGE</h1>
+      <p>من تعليق صوتي مرفوع… إلى فيديو مُتحقَّق قابل للتنزيل</p>
+    </div>
+  </div>
+  <nav>
+    <a href="#results">النتائج</a>
+    <a href="#videos">المقاطع</a>
+    <a href="#docs">المستندات</a>
+    <a href="#limits">الحدود</a>
+    <a class="cta" href="https://github.com/zoraikih/media-forge" target="_blank" rel="noopener">الكود على GitHub ↗</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">مشروع خط إنتاج وسائط · تشغيل حقيقي، لا عرض تجريبي مُصمَّم</p>
+    <h2>تعليق صوتي يدخل، <span>فيديو مُتحقَّق</span> يخرج.</h2>
+    <p class="lede">MEDIA FORGE يستقبل ملفاً صوتياً ووصفاً باللغة الطبيعية، يخطط سير العمل
+    (الذكاء الاصطناعي أو قالب حزمة مشاهد)، ينفّذه بمحركات حقيقية (WhisperX، Remotion، FFmpeg)،
+    ثم يرفض التسليم إن سقط أي باب من بوابات الجودة الثلاث والعشرين. ما يُسلَّم، مُقاس: مدة
+    الصوت مقابل الصورة، معدل الترميز، ارتفاع الصوت EBU R128، ثقة كل كلمة، وثمن الدقيقة.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#videos">شاهد المخرجات</a>
+      <a class="btn ghost" href="#results">أرقام مجموعة الانحدار</a>
+    </div>
+  </div>
+  <ul class="kpis">
+    <li><b>5</b><span>نطاقات مُنجزة</span></li>
+    <li><b>2</b><span>لغتان (عربي/إنجليزي)</span></li>
+    <li><b>23/23</b><span>بوابات لكل مقطع</span></li>
+    <li><b>5/5</b><span>ضوابط سالبة مُكتشفة</span></li>
+    <li><b>102</b><span>اختباراً خلفياً ناجحاً</span></li>
+    <li><b>$0.0117</b><span>لكل دقيقة مُسلَّمة</span></li>
+  </ul>
+</section>
+
+<section class="pipeline">
+  <h3>كيف يسير المقطع</h3>
+  <ol class="stages">
+    <li><b>رفع</b><span>تحقق الامتداد والبايتات السحرية ومسح البرمجيات الخبيثة</span></li>
+    <li><b>تخطيط</b><span>حزمة مشاهد مسجّلة أو مخطط ذكاء اصطناعي مُقيَّد بقائمة عمليات</span></li>
+    <li><b>تفريغ</b><span>WhisperX: كلمة بكلمة، مع ثقة وطوابع زمنية</span></li>
+    <li><b>رسم</b><span>Remotion: مشاهد متحركة، ترجمات جملية باتجاه اللغة</span></li>
+    <li><b>تجميع</b><span>FFmpeg: loudnorm إلى ‎-23 LUFS، CRF 18، محاذاة صوت/صورة</span></li>
+    <li><b>تحقق</b><span>23 باباً؛ فشل واحد = رفض صريح، لا نجاح مزيّف</span></li>
+  </ol>
+</section>
+
+<section class="phases">
+  <h3>الطريق حتى هنا</h3>
+  <div class="timeline">
+    <div class="phase done"><b>المرحلة 0</b><span>إثبات قابلية المحركات (FFmpeg، Remotion، Manim، Three.js)</span></div>
+    <div class="phase done"><b>المرحلة 1</b><span>الأساس: FastAPI + استوديو React + دورة حياة المهام</span></div>
+    <div class="phase done"><b>المرحلة 2</b><span>المحرك التنفيذي والعامل المستقل وأول سير عمل كامل</span></div>
+    <div class="phase done"><b>التصحيح</b><span>علاج أربعة أسباب جذرية (لا مشاهد، انزياح 2.997 ث، 125 كيلوبت/ث، نجاح مزيّف)</span></div>
+    <div class="phase review"><b>مراجعة مستقلة</b><span>قبول مشروط للإصلاح، رفض كدليل جاهزية، سبع أوامر O1–O7</span></div>
+    <div class="phase done"><b>الإغلاق</b><span>تنفيذ الأوامر السبع بأرقام؛ O5 قبل أي تعرض عام</span></div>
+    <div class="phase now"><b>مجموعة الانحدار</b><span>خمسة نطاقات ولغتان تمرّ عبر المصفوفة — شرطا الفتح #2 و#3 مُغلقان</span></div>
+  </div>
+</section>
+
+<section id="results" class="results">
+  <h3>مجموعة الانحدار الخماسية — الأرقام كما قُيسَت</h3>
+  <p class="note">تشغيل حقيقي واحد: PostgreSQL، عامل مستقل، WhisperX small، Remotion، ومُحقِّق بـ 23 باباً.
+  التاريخ: 28 ديسمبر 2026. المصدر: <code>evidence/corpus_regression/</code>.</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>النطاق</th><th>اللغة</th><th>المدة</th><th>الترميز</th><th>فرق الصوت/الصورة</th><th>الترجمات</th><th>أدنى ثقة</th><th>المشاهد</th><th>البوابات</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>دورة الماء</td><td>عربي</td><td>26.433 ث</td><td>904 ألف بت/ث</td><td>0.011 ث</td><td>6</td><td>0.877</td><td>4</td><td class="ok">23/23</td></tr>
+      <tr><td>البناء الضوئي</td><td>إنجليزي</td><td>27.500 ث</td><td>1.37 مليون بت/ث</td><td>0.002 ث</td><td>7</td><td>0.983</td><td>2</td><td class="ok">23/23</td></tr>
+      <tr><td>المجموعة الشمسية</td><td>عربي</td><td>27.567 ث</td><td>1.15 مليون بت/ث</td><td>0.002 ث</td><td>7</td><td>0.896</td><td>2</td><td class="ok">23/23</td></tr>
+      <tr><td>دورة الصخور</td><td>إنجليزي</td><td>27.067 ث</td><td>1.22 مليون بت/ث</td><td>0.002 ث</td><td>8</td><td>0.977</td><td>2</td><td class="ok">23/23</td></tr>
+      <tr><td>حالات المادة</td><td>عربي</td><td>27.667 ث</td><td>1.73 مليون بت/ث</td><td>0.002 ث</td><td>7</td><td>0.907</td><td>2</td><td class="ok">23/23</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>الضوابط السالبة: هل تميّز البوابات عيباً حقيقياً؟</h3>
+  <p class="note">لكل نطاق عيب واحد محقون في مخرجه هو، ثم يُمرَّر على المجموعة نفسها. لو مرّ عيب، فالبوابات لا تعمل.</p>
+  <ul class="negatives">
+    <li><b>دورة الماء</b> — إزالة المسار الصوتي → <em>4 بوابات</em> سقطت</li>
+    <li><b>البناء الضوئي</b> — إفراغ الترجمة → <em>4 بوابات</em> سقطت</li>
+    <li><b>المجموعة الشمسية</b> — اختلاف المدتين → <em>3 بوابات</em> سقطت</li>
+    <li><b>دورة الصخور</b> — صورة ثابتة → <em>بوابتان</em> سقطتا</li>
+    <li><b>حالات المادة</b> — ترجمة بلغة أخرى → <em>باب واحد</em> سقط، وهو الباب الجديد</li>
+  </ul>
+  <p class="note strong">5 من 5 ضوابط مُكتشفة. والباب المصحَّح (لغة الترجمة) كشف أثناء التشغيلة الأولى عيباً حقيقياً:
+  الترجمات الإنجليزية كانت تُنهى بفاصلة عربية «،» — أُصلح، ومُنع تكراره.</p>
+
+  <div class="cost">
+    <div><b>136.2 ثانية</b><span>فيديو مُسلَّم</span></div>
+    <div><b>784.2 ثانية</b><span>زمن آلة مقيس</span></div>
+    <div><b>$0.0266</b><span>تكلفة مرجعية (CPU)</span></div>
+    <div><b>345 ث · $0.0117</b><span>عن كل دقيقة مُسلَّمة</span></div>
+  </div>
+</section>
+
+<section id="videos" class="videos">
+  <h3>المقاطع الخمسة — كما خرجت من الخط، بلا تعديل</h3>
+  <p class="note">كل مقطع هنا هو ملف التسليم نفسه في المستودع: <code>evidence/corpus_regression/&lt;نطاق&gt;/final_video.mp4</code></p>
+  <div class="grid" id="video-grid">
+    <figure>
+      <video controls preload="metadata" poster="screenshots/scene_evaporation.png"
+        src="https://cdn.jsdelivr.net/gh/zoraikih/media-forge@main/evidence/corpus_regression/water_cycle/final_video.mp4"></video>
+      <figcaption><b>دورة الماء</b><span>عربي · 26.4 ث · أربعة مشاهد متحركة · 6 ترجمات</span></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="metadata"
+        src="https://cdn.jsdelivr.net/gh/zoraikih/media-forge@main/evidence/corpus_regression/photosynthesis/final_video.mp4"></video>
+      <figcaption><b>البناء الضوئي</b><span>إنجليزي · 27.5 ث · امتصاص الضوء وتبادل الغازات</span></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="metadata"
+        src="https://cdn.jsdelivr.net/gh/zoraikih/media-forge@main/evidence/corpus_regression/solar_system/final_video.mp4"></video>
+      <figcaption><b>المجموعة الشمسية</b><span>عربي · 27.6 ث · المدار والدوران</span></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="metadata"
+        src="https://cdn.jsdelivr.net/gh/zoraikih/media-forge@main/evidence/corpus_regression/rock_cycle/final_video.mp4"></video>
+      <figcaption><b>دورة الصخور</b><span>إنجليزي · 27.1 ث · تبريد الصهارة وتراكم الرواسب</span></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="metadata"
+        src="https://cdn.jsdelivr.net/gh/zoraikih/media-forge@main/evidence/corpus_regression/states_of_matter/final_video.mp4"></video>
+      <figcaption><b>حالات المادة</b><span>عربي · 27.7 ث · الشبكة الصلبة والغاز المتّسع</span></figcaption>
+    </figure>
+  </div>
+
+  <h3>من داخل الاستوديو ومن داخل الفيديو</h3>
+  <div class="shots">
+    <img src="screenshots/studio_workflow.png" alt="استوديو MEDIA FORGE: سير عمل مكتمل" loading="lazy">
+    <img src="screenshots/scene_evaporation.png" alt="مشهد التبخر" loading="lazy">
+    <img src="screenshots/captions.png" alt="ترجمة عربية داخل الفيديو" loading="lazy">
+    <img src="screenshots/scene_condensation.png" alt="مشهد التكاثف" loading="lazy">
+  </div>
+</section>
+
+<section id="docs" class="docs">
+  <h3>المستندات — تقارير المشروع كاملة</h3>
+  <p class="note">كل تقرير بنسختيه DOCX وPDF، مُولَّد من ملفات القياس لا من التقدير.</p>
+  <div class="doc-grid">
+    <a class="doc" href="https://github.com/zoraikih/media-forge/blob/main/docs/reports/MEDIA_FORGE_Regression_Corpus_Report.pdf" target="_blank" rel="noopener">
+      <b>تقرير مجموعة الانحدار الخماسية</b><span>الأحدث · إغلاق شرطَي فتح المرحلة 3 بالأرقام</span><em>PDF · DOCX</em>
+    </a>
+    <a class="doc" href="https://github.com/zoraikih/media-forge/blob/main/docs/reports/MEDIA_FORGE_Review_Closure_Report.pdf" target="_blank" rel="noopener">
+      <b>تقرير إغلاق المراجعة O1–O7</b><span>الأوامر السبع ومعيار إنجاز كل أمر</span><em>PDF · DOCX</em>
+    </a>
+    <a class="doc" href="https://github.com/zoraikih/media-forge/blob/main/docs/reports/MEDIA_FORGE_Independent_Review.pdf" target="_blank" rel="noopener">
+      <b>المراجعة المستقلة</b><span>محضر مداولة وقرار: قبول مشروط، لا فتح للمرحلة 3 قبل O1–O7</span><em>PDF · DOCX</em>
+    </a>
+    <a class="doc" href="https://github.com/zoraikih/media-forge/blob/main/docs/reports/MEDIA_FORGE_Phase2_Correction_Report.pdf" target="_blank" rel="noopener">
+      <b>تقرير تصحيح المرحلة 2</b><span>الأسباب الجذرية الأربعة وعلاجها والأدلة</span><em>PDF · DOCX</em>
+    </a>
+  </div>
+  <p class="note">وثائق المطوّر داخل المستودع: <code>docs/</code> — المعمارية، الجودة، التكلفة، الأمان،
+  مصفوفة التغطية، نطاق إعادة الإنتاج، وسجل المخاطر.</p>
+</section>
+
+<section id="limits" class="limits">
+  <h3>ما لم يُقس — بصراحة</h3>
+  <ul>
+    <li>المراجعة البشرية الموقّعة (الشرط الرابع) ما تزال مفتوحة: حقل <code>reviewed_by</code> فارغ في المخرجات الخمسة، ولا يُغلقه برنامج.</li>
+    <li>سعة GPU غير مقيسة؛ كل أرقام التكلفة على CPU فقط (2 vCPU / 4.1 GiB).</li>
+    <li>O5 مُنفَّذ ومُختبر (102 اختبار)، لكن بلا مزوّدين حقيقيين: لا خادم ClamAV، وS3 على محاكي، ولا مزوّد هوية حقيقي.</li>
+    <li>طوابع الكلمات من الانتباه لا من المواءمة القسرية؛ الثقة مُسجَّلة لكل كلمة.</li>
+    <li>التعليق الصوتي مدخل يرفعه المستخدم. الصوت العربي في المجموعة رُكِّب بـ gTTS لأن صوت المنصة العربي لم يكن مفهوماً لنموذج الاستماع (مُقاس ومُوثَّق).</li>
+    <li>هذا الموقع واجهة عرض وثائقية. المنتج نفسه يحتاج خادماً (Python، FFmpeg، PostgreSQL، Remotion) — التعليمات في <code>README.md</code> داخل المستودع.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>MEDIA FORGE · قياسات 28 ديسمبر 2026 · الكود والأدلة والمستندات كلها في
+  <a href="https://github.com/zoraikih/media-forge" target="_blank" rel="noopener">github.com/zoraikih/media-forge</a></p>
+</footer>
+
+<script>
+// Fallback: jsDelivr قد يحجب مستودعاً ضخماً؛ إن فشل المصدر نستخدم الرابط الخام.
+document.querySelectorAll("video").forEach(function (v) {
+  v.addEventListener("error", function () {
+    if (v.dataset.fallback) return;
+    v.dataset.fallback = "1";
+    var path = v.getAttribute("src").split("@main/")[1];
+    v.src = "https://raw.githubusercontent.com/zoraikih/media-forge/main/" + path;
+    v.load();
+  }, { once: true });
+});
+</script>
+</body>
+</html>

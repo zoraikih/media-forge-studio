@@ -1,0 +1,259 @@
+{
+  "environment": {
+    "database": "PostgreSQL (pgserver)",
+    "api": "uvicorn",
+    "worker": "python -m app.worker",
+    "auth": "token + admin session (single-user first)"
+  },
+  "project": {
+    "id": "99cf35c0daf6492989307c4b0bd1ac2f",
+    "name": "Arabic Water Cycle Explainer"
+  },
+  "asset": {
+    "id": "11cae9decd6b4aa885f96763caa13b2c",
+    "name": "water_cycle_narration.wav",
+    "kind": "audio"
+  },
+  "prompt": "Create a 30-second Arabic educational video about the water cycle with Arabic captions and a 3D intro.",
+  "workflow": {
+    "id": "525afd2e1e364e0380d96a541c6029b3",
+    "state": "completed",
+    "source": "ai",
+    "model": "glm-4-plus",
+    "template": "narrated_video",
+    "nodes": {
+      "probe": {
+        "state": "completed",
+        "job_id": "b338008ca1324f03badd37533956b1a1",
+        "outputs": [],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "extract_audio": {
+        "state": "completed",
+        "job_id": "ca832e266f294d45b90a675f0dc8560c",
+        "outputs": [
+          "b5c34cb548e44cc99b87b30076c4d87f"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "transcribe": {
+        "state": "completed",
+        "job_id": "2cd0f73b07d6443ebf07b786ec5c3fba",
+        "outputs": [
+          "933a1b76f40044c0806c40de1ce1b882",
+          "c502d9020cbd4d73a577a32cd6838c2d"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "render_intro": {
+        "state": "completed",
+        "job_id": "f0fa4525f31845f08df6f8fd8ea364e7",
+        "outputs": [
+          "2fd913fc68024ea0a111d669cb98cceb"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "render_narrated": {
+        "state": "completed",
+        "job_id": "52a65cde90f44603892f574c9666990c",
+        "outputs": [
+          "494540104246498eb0159cd51c9e5ce6"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "concat": {
+        "state": "completed",
+        "job_id": "1de2b3494475458a81a3f9dad0661809",
+        "outputs": [
+          "d604c7e19e0a48118356c48bb4856534"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "validate": {
+        "state": "completed",
+        "job_id": "026bcd1e594f4378ac3b0a4cf203911c",
+        "outputs": [
+          "8debc92f6d8e4842a7b0965eb9457bac"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      }
+    },
+    "plan_nodes": 7
+  },
+  "stages": {
+    "probe": {
+      "state": "completed",
+      "started_at": "2026-12-27T02:31:48.178348Z",
+      "finished_at": "2026-12-27T02:31:48.289293Z",
+      "duration_s": 0.1,
+      "error_code": null
+    },
+    "extract_audio": {
+      "state": "completed",
+      "started_at": "2026-12-27T02:32:02.081716Z",
+      "finished_at": "2026-12-27T02:32:02.493844Z",
+      "duration_s": 0.4,
+      "error_code": null
+    },
+    "transcribe": {
+      "state": "completed",
+      "started_at": "2026-12-27T02:32:02.508748Z",
+      "finished_at": "2026-12-27T02:32:15.935932Z",
+      "duration_s": 13.4,
+      "error_code": null
+    },
+    "render_intro": {
+      "state": "completed",
+      "started_at": "2026-12-27T02:31:48.620608Z",
+      "finished_at": "2026-12-27T02:32:01.969606Z",
+      "duration_s": 13.3,
+      "error_code": null
+    },
+    "render_narrated": {
+      "state": "completed",
+      "started_at": "2026-12-27T02:32:15.948117Z",
+      "finished_at": "2026-12-27T02:33:08.358558Z",
+      "duration_s": 52.4,
+      "error_code": null
+    },
+    "concat": {
+      "state": "completed",
+      "started_at": "2026-12-27T02:33:08.471234Z",
+      "finished_at": "2026-12-27T02:33:15.833354Z",
+      "duration_s": 7.4,
+      "error_code": null
+    },
+    "validate": {
+      "state": "completed",
+      "started_at": "2026-12-27T02:33:15.945149Z",
+      "finished_at": "2026-12-27T02:33:17.358098Z",
+      "duration_s": 1.4,
+      "error_code": null
+    }
+  },
+  "deliverable": {
+    "video_asset_id": "d604c7e19e0a48118356c48bb4856534",
+    "srt_asset_id": "933a1b76f40044c0806c40de1ce1b882",
+    "validation": {
+      "valid": true,
+      "checked_at": "2026-12-27T02:33:17.352168+00:00",
+      "duration_s": 26.933333,
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "sample_rate": null,
+          "channels": null
+        },
+        {
+          "type": "audio",
+          "codec": "aac",
+          "width": null,
+          "height": null,
+          "fps": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "decode_returncode": 0,
+      "problems": [],
+      "outputs": [
+        {
+          "asset_id": "8debc92f6d8e4842a7b0965eb9457bac",
+          "label": "validation_report",
+          "size_bytes": 505,
+          "metadata": {}
+        }
+      ]
+    },
+    "video_bytes": 818023,
+    "duration_s": "26.933333",
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "width": null,
+        "height": null
+      }
+    ],
+    "decode_returncode": 0,
+    "decode_problems": [],
+    "frames": {
+      "intro": {
+        "stddev": [
+          35.5,
+          30.9,
+          19.3
+        ],
+        "unique_colors": 209
+      },
+      "caption": {
+        "stddev": [
+          21.7,
+          27.1,
+          26.9
+        ],
+        "unique_colors": 2044
+      },
+      "caption_late": {
+        "stddev": [
+          22.2,
+          28.7,
+          28.5
+        ],
+        "unique_colors": 2098
+      }
+    }
+  },
+  "screenshots": [
+    {
+      "file": "login_desktop_1280x900.png",
+      "url": "http://127.0.0.1:5173/",
+      "bytes": 344904
+    },
+    {
+      "file": "command_center_1280x900.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2#/command",
+      "bytes": 71125
+    },
+    {
+      "file": "workflow_proposed_1280x900.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2#/workflows/525afd2e1e364e0380d96a541c6029b3",
+      "bytes": 102361
+    },
+    {
+      "file": "workflow_completed_1280x900.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2#/workflows/525afd2e1e364e0380d96a541c6029b3",
+      "bytes": 106066
+    },
+    {
+      "file": "workflow_completed_tablet_768x1024.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2#/workflows/525afd2e1e364e0380d96a541c6029b3",
+      "bytes": 92294
+    }
+  ],
+  "verdict": true
+}

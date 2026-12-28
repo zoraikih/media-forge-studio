@@ -1,0 +1,906 @@
+{
+  "water_cycle": {
+    "prompt": "Create an Arabic educational video about the water cycle",
+    "narration_asset_id": "d5984777ceaf41ebb0f677b1aed93386",
+    "plan": {
+      "scene_pack": {
+        "id": "water_cycle",
+        "version": "1.1.0"
+      },
+      "language": "ar",
+      "scenes": [
+        {
+          "id": "evaporation",
+          "kind": "evaporation",
+          "label": "التبخر"
+        },
+        {
+          "id": "condensation",
+          "kind": "condensation",
+          "label": "التكاثف"
+        },
+        {
+          "id": "precipitation",
+          "kind": "precipitation",
+          "label": "التساقط"
+        },
+        {
+          "id": "collection",
+          "kind": "collection",
+          "label": "التجميع"
+        }
+      ],
+      "captions_policy": {
+        "max_words_per_phrase": 6,
+        "max_phrase_seconds": 3.4,
+        "language": "ar",
+        "review_threshold": 0.72,
+        "lexicon": {
+          "صحب": "سحب",
+          "ألسحاب": "السحاب",
+          "بخور": "بخار",
+          "المطرر": "المطر"
+        }
+      },
+      "quality": {
+        "required_scenes": [
+          "evaporation",
+          "condensation",
+          "precipitation",
+          "collection"
+        ],
+        "captions_min": 6,
+        "av_tolerance_seconds": 0.15,
+        "min_video_bitrate_bps": 500000,
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "codecs": {
+          "video": "h264",
+          "audio": "aac"
+        },
+        "loudness_target_lufs": -23.0,
+        "loudness_tolerance_lufs": 3.0,
+        "true_peak_max_dbtp": -1.0,
+        "caption_language": "ar"
+      }
+    },
+    "workflow": {
+      "id": "850765f9a36e495d905e829bcea83a79",
+      "state": "completed",
+      "error": null
+    },
+    "stages": {
+      "probe": {
+        "state": "completed",
+        "runtime_seconds": 0.086,
+        "error_code": null
+      },
+      "extract_audio": {
+        "state": "completed",
+        "runtime_seconds": 0.493,
+        "error_code": null
+      },
+      "transcribe": {
+        "state": "completed",
+        "runtime_seconds": 15.292,
+        "error_code": null
+      },
+      "render_intro": {
+        "state": "completed",
+        "runtime_seconds": 38.52,
+        "error_code": null
+      },
+      "render_narrated": {
+        "state": "completed",
+        "runtime_seconds": 82.558,
+        "error_code": null
+      },
+      "concat": {
+        "state": "completed",
+        "runtime_seconds": 25.547,
+        "error_code": null
+      },
+      "validate": {
+        "state": "completed",
+        "runtime_seconds": 5.161,
+        "error_code": null
+      }
+    },
+    "ledger": {
+      "nodes": {
+        "probe": 0.086,
+        "extract_audio": 0.493,
+        "transcribe": 15.292,
+        "render_intro": 38.52,
+        "render_narrated": 82.558,
+        "concat": 25.547,
+        "validate": 5.161
+      },
+      "total_seconds": 167.657,
+      "estimated_cost_usd": 0.0057
+    },
+    "video": {
+      "bytes": 3484245,
+      "video_duration_s": 26.433,
+      "audio_duration_s": 26.422,
+      "av_diff_s": 0.011,
+      "video_bitrate": 904052,
+      "audio_bitrate": 141164,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "decode_returncode": 0
+    },
+    "captions": {
+      "count": 6,
+      "language_confidences": [
+        0.925,
+        0.889,
+        0.949,
+        0.953,
+        0.877,
+        0.947
+      ],
+      "needs_review": 0,
+      "lexicon_corrections": [
+        {
+          "index": 25,
+          "from": "صحب",
+          "to": "سحب",
+          "start": 16.98,
+          "end": 17.54
+        }
+      ],
+      "timing_method": "whisperx-attention-words",
+      "sample": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": "دورة الماء عملية طبيعية مستمرة،",
+          "confidence": 0.925,
+          "needs_review": false
+        },
+        {
+          "start": 4.0,
+          "end": 8.02,
+          "text": "تحدث في الطبيعة تبدأ حين يتبخر،",
+          "confidence": 0.889,
+          "needs_review": false
+        }
+      ]
+    },
+    "scenes": [
+      {
+        "id": "evaporation",
+        "kind": "evaporation",
+        "start": 0.0,
+        "end": 12.72,
+        "timing_method": "cue"
+      },
+      {
+        "id": "condensation",
+        "kind": "condensation",
+        "start": 12.72,
+        "end": 18.6,
+        "timing_method": "cue"
+      },
+      {
+        "id": "precipitation",
+        "kind": "precipitation",
+        "start": 18.6,
+        "end": 20.7,
+        "timing_method": "cue"
+      },
+      {
+        "id": "collection",
+        "kind": "collection",
+        "start": 20.7,
+        "end": 23.424,
+        "timing_method": "cue"
+      }
+    ],
+    "gates": {
+      "total": 23,
+      "failed": [],
+      "valid": true
+    },
+    "asr_text": "دورة الماء عملية طبيعية مستمرة، تحدث في الطبيعة تبدأ حين يتبخر، الماء من البحار والمحيطات بفعل حرارة، الشمس يتكثف بخار الماء في السماء، على شكل سحب ثم يسقط المطر، على الأرض ويعود الماء إلى البحار."
+  },
+  "photosynthesis": {
+    "prompt": "Create a video about photosynthesis",
+    "narration_asset_id": "0c387999190c47d7820e6724848aad6d",
+    "plan": {
+      "scene_pack": {
+        "id": "photosynthesis",
+        "version": "1.0.0"
+      },
+      "language": "en",
+      "scenes": [
+        {
+          "id": "light_absorption",
+          "kind": "light_absorption",
+          "label": "Light absorption"
+        },
+        {
+          "id": "gas_exchange",
+          "kind": "gas_exchange",
+          "label": "Gas exchange"
+        }
+      ],
+      "captions_policy": {
+        "max_words_per_phrase": 6,
+        "max_phrase_seconds": 3.4,
+        "language": "en",
+        "review_threshold": 0.72,
+        "lexicon": {}
+      },
+      "quality": {
+        "required_scenes": [
+          "light_absorption",
+          "gas_exchange"
+        ],
+        "captions_min": 5,
+        "av_tolerance_seconds": 0.15,
+        "min_video_bitrate_bps": 500000,
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "codecs": {
+          "video": "h264",
+          "audio": "aac"
+        },
+        "loudness_target_lufs": -23.0,
+        "loudness_tolerance_lufs": 3.0,
+        "true_peak_max_dbtp": -1.0,
+        "caption_language": "en"
+      }
+    },
+    "workflow": {
+      "id": "ede254f2b69f45da9f9ac52e77a6cfd0",
+      "state": "completed",
+      "error": null
+    },
+    "stages": {
+      "probe": {
+        "state": "completed",
+        "runtime_seconds": 0.126,
+        "error_code": null
+      },
+      "extract_audio": {
+        "state": "completed",
+        "runtime_seconds": 0.525,
+        "error_code": null
+      },
+      "transcribe": {
+        "state": "completed",
+        "runtime_seconds": 11.511,
+        "error_code": null
+      },
+      "render_intro": {
+        "state": "completed",
+        "runtime_seconds": 22.556,
+        "error_code": null
+      },
+      "render_narrated": {
+        "state": "completed",
+        "runtime_seconds": 72.534,
+        "error_code": null
+      },
+      "concat": {
+        "state": "completed",
+        "runtime_seconds": 24.912,
+        "error_code": null
+      },
+      "validate": {
+        "state": "completed",
+        "runtime_seconds": 5.5,
+        "error_code": null
+      }
+    },
+    "ledger": {
+      "nodes": {
+        "probe": 0.126,
+        "extract_audio": 0.525,
+        "transcribe": 11.511,
+        "render_intro": 22.556,
+        "render_narrated": 72.534,
+        "concat": 24.912,
+        "validate": 5.5
+      },
+      "total_seconds": 137.664,
+      "estimated_cost_usd": 0.0047
+    },
+    "video": {
+      "bytes": 5216222,
+      "video_duration_s": 27.5,
+      "audio_duration_s": 27.48,
+      "av_diff_s": 0.02,
+      "video_bitrate": 1366348,
+      "audio_bitrate": 142146,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "decode_returncode": 0
+    },
+    "captions": {
+      "count": 7,
+      "language_confidences": [
+        0.986,
+        0.994,
+        0.986,
+        0.998,
+        0.99,
+        0.983,
+        0.998
+      ],
+      "needs_review": 0,
+      "lexicon_corrections": [],
+      "timing_method": "whisperx-attention-words",
+      "sample": [
+        {
+          "start": 0.0,
+          "end": 3.58,
+          "text": "Photosynthesis is how a plant makes,",
+          "confidence": 0.986,
+          "needs_review": false
+        },
+        {
+          "start": 3.58,
+          "end": 7.2,
+          "text": "its own food. First, the leaf,",
+          "confidence": 0.994,
+          "needs_review": false
+        }
+      ]
+    },
+    "scenes": [
+      {
+        "id": "light_absorption",
+        "kind": "light_absorption",
+        "start": 0.0,
+        "end": 13.96,
+        "timing_method": "cue"
+      },
+      {
+        "id": "gas_exchange",
+        "kind": "gas_exchange",
+        "start": 13.96,
+        "end": 24.48,
+        "timing_method": "cue"
+      }
+    ],
+    "gates": {
+      "total": 23,
+      "failed": [],
+      "valid": true
+    },
+    "asr_text": "Photosynthesis is how a plant makes, its own food. First, the leaf, absorbs sunlight and turns it into, energy. Then, the plant takes in, carbon dioxide and releases oxygen into, the air. Finally, belief produces, sugar that feeds the whole plant."
+  },
+  "solar_system": {
+    "prompt": "أنشئ فيديو عن المجموعة الشمسية",
+    "narration_asset_id": "bf2684cb9ca043d285f5fd3af3b6d56d",
+    "plan": {
+      "scene_pack": {
+        "id": "solar_system",
+        "version": "1.0.0"
+      },
+      "language": "ar",
+      "scenes": [
+        {
+          "id": "orbit",
+          "kind": "orbit",
+          "label": "المدار"
+        },
+        {
+          "id": "rotation",
+          "kind": "rotation",
+          "label": "الدوران"
+        }
+      ],
+      "captions_policy": {
+        "max_words_per_phrase": 6,
+        "max_phrase_seconds": 3.4,
+        "language": "ar",
+        "review_threshold": 0.72,
+        "lexicon": {}
+      },
+      "quality": {
+        "required_scenes": [
+          "orbit",
+          "rotation"
+        ],
+        "captions_min": 5,
+        "av_tolerance_seconds": 0.15,
+        "min_video_bitrate_bps": 500000,
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "codecs": {
+          "video": "h264",
+          "audio": "aac"
+        },
+        "loudness_target_lufs": -23.0,
+        "loudness_tolerance_lufs": 3.0,
+        "true_peak_max_dbtp": -1.0,
+        "caption_language": "ar"
+      }
+    },
+    "workflow": {
+      "id": "33ae86e95c44428ab1d85911a317d640",
+      "state": "completed",
+      "error": null
+    },
+    "stages": {
+      "probe": {
+        "state": "completed",
+        "runtime_seconds": 0.069,
+        "error_code": null
+      },
+      "extract_audio": {
+        "state": "completed",
+        "runtime_seconds": 0.563,
+        "error_code": null
+      },
+      "transcribe": {
+        "state": "completed",
+        "runtime_seconds": 20.013,
+        "error_code": null
+      },
+      "render_intro": {
+        "state": "completed",
+        "runtime_seconds": 22.992,
+        "error_code": null
+      },
+      "render_narrated": {
+        "state": "completed",
+        "runtime_seconds": 64.973,
+        "error_code": null
+      },
+      "concat": {
+        "state": "completed",
+        "runtime_seconds": 22.703,
+        "error_code": null
+      },
+      "validate": {
+        "state": "completed",
+        "runtime_seconds": 5.5,
+        "error_code": null
+      }
+    },
+    "ledger": {
+      "nodes": {
+        "probe": 0.069,
+        "extract_audio": 0.563,
+        "transcribe": 20.013,
+        "render_intro": 22.992,
+        "render_narrated": 64.973,
+        "concat": 22.703,
+        "validate": 5.5
+      },
+      "total_seconds": 136.813,
+      "estimated_cost_usd": 0.0046
+    },
+    "video": {
+      "bytes": 4448454,
+      "video_duration_s": 27.567,
+      "audio_duration_s": 27.565,
+      "av_diff_s": 0.002,
+      "video_bitrate": 1148267,
+      "audio_bitrate": 133385,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "decode_returncode": 0
+    },
+    "captions": {
+      "count": 7,
+      "language_confidences": [
+        0.915,
+        0.956,
+        0.978,
+        0.896,
+        0.964,
+        0.918,
+        0.963
+      ],
+      "needs_review": 0,
+      "lexicon_corrections": [],
+      "timing_method": "whisperx-attention-words",
+      "sample": [
+        {
+          "start": 0.0,
+          "end": 3.86,
+          "text": "المجموعة الشمسية مجموعة من الكواكب،",
+          "confidence": 0.915,
+          "needs_review": false
+        },
+        {
+          "start": 3.86,
+          "end": 7.48,
+          "text": "تدور حول الشمسي الكواكب،",
+          "confidence": 0.956,
+          "needs_review": false
+        }
+      ]
+    },
+    "scenes": [
+      {
+        "id": "orbit",
+        "kind": "orbit",
+        "start": 0.0,
+        "end": 15.16,
+        "timing_method": "cue"
+      },
+      {
+        "id": "rotation",
+        "kind": "rotation",
+        "start": 15.16,
+        "end": 24.564,
+        "timing_method": "cue"
+      }
+    ],
+    "gates": {
+      "total": 23,
+      "failed": [],
+      "valid": true
+    },
+    "asr_text": "المجموعة الشمسية مجموعة من الكواكب، تدور حول الشمسي الكواكب، تتحرك في مدارات ثابتة بسبب، جذبية الشمسي الأرض تدور، حول نفسها مرة واحدة كل يوم، هذا الدوران يسبب التعاقبة بين، الليل والنهار."
+  },
+  "rock_cycle": {
+    "prompt": "Create a video about the rock cycle",
+    "narration_asset_id": "fb4f9d315e7b4f939ba4c0ef786ce8e0",
+    "plan": {
+      "scene_pack": {
+        "id": "rock_cycle",
+        "version": "1.0.0"
+      },
+      "language": "en",
+      "scenes": [
+        {
+          "id": "magma_cooling",
+          "kind": "magma_cooling",
+          "label": "Magma cooling"
+        },
+        {
+          "id": "sediment_layering",
+          "kind": "sediment_layering",
+          "label": "Sediment layering"
+        }
+      ],
+      "captions_policy": {
+        "max_words_per_phrase": 6,
+        "max_phrase_seconds": 3.4,
+        "language": "en",
+        "review_threshold": 0.72,
+        "lexicon": {}
+      },
+      "quality": {
+        "required_scenes": [
+          "magma_cooling",
+          "sediment_layering"
+        ],
+        "captions_min": 5,
+        "av_tolerance_seconds": 0.15,
+        "min_video_bitrate_bps": 500000,
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "codecs": {
+          "video": "h264",
+          "audio": "aac"
+        },
+        "loudness_target_lufs": -23.0,
+        "loudness_tolerance_lufs": 3.0,
+        "true_peak_max_dbtp": -1.0,
+        "caption_language": "en"
+      }
+    },
+    "workflow": {
+      "id": "a317dbb0f5ad40978cddb12d55d6f66d",
+      "state": "completed",
+      "error": null
+    },
+    "stages": {
+      "probe": {
+        "state": "completed",
+        "runtime_seconds": 0.068,
+        "error_code": null
+      },
+      "extract_audio": {
+        "state": "completed",
+        "runtime_seconds": 0.507,
+        "error_code": null
+      },
+      "transcribe": {
+        "state": "completed",
+        "runtime_seconds": 16.186,
+        "error_code": null
+      },
+      "render_intro": {
+        "state": "completed",
+        "runtime_seconds": 21.818,
+        "error_code": null
+      },
+      "render_narrated": {
+        "state": "completed",
+        "runtime_seconds": 69.633,
+        "error_code": null
+      },
+      "concat": {
+        "state": "completed",
+        "runtime_seconds": 24.324,
+        "error_code": null
+      },
+      "validate": {
+        "state": "completed",
+        "runtime_seconds": 5.153,
+        "error_code": null
+      }
+    },
+    "ledger": {
+      "nodes": {
+        "probe": 0.068,
+        "extract_audio": 0.507,
+        "transcribe": 16.186,
+        "render_intro": 21.818,
+        "render_narrated": 69.633,
+        "concat": 24.324,
+        "validate": 5.153
+      },
+      "total_seconds": 137.689,
+      "estimated_cost_usd": 0.0047
+    },
+    "video": {
+      "bytes": 4628247,
+      "video_duration_s": 27.067,
+      "audio_duration_s": 27.065,
+      "av_diff_s": 0.002,
+      "video_bitrate": 1216283,
+      "audio_bitrate": 142330,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "decode_returncode": 0
+    },
+    "captions": {
+      "count": 8,
+      "language_confidences": [
+        0.977,
+        0.995,
+        0.985,
+        0.997,
+        0.995,
+        0.997,
+        0.992,
+        0.988
+      ],
+      "needs_review": 0,
+      "lexicon_corrections": [],
+      "timing_method": "whisperx-attention-words",
+      "sample": [
+        {
+          "start": 0.0,
+          "end": 2.84,
+          "text": "The rock cycle describes how rocks,",
+          "confidence": 0.977,
+          "needs_review": false
+        },
+        {
+          "start": 2.84,
+          "end": 6.52,
+          "text": "change over millions of years. Deep,",
+          "confidence": 0.995,
+          "needs_review": false
+        }
+      ]
+    },
+    "scenes": [
+      {
+        "id": "magma_cooling",
+        "kind": "magma_cooling",
+        "start": 0.0,
+        "end": 17.62,
+        "timing_method": "cue"
+      },
+      {
+        "id": "sediment_layering",
+        "kind": "sediment_layering",
+        "start": 17.62,
+        "end": 24.04,
+        "timing_method": "cue"
+      }
+    ],
+    "gates": {
+      "total": 23,
+      "failed": [],
+      "valid": true
+    },
+    "asr_text": "The rock cycle describes how rocks, change over millions of years. Deep, underground, magma cools and hardens, into solid rock. On the surface, wind and water break rocks into, small pieces of sediment. Over time, layers of sediment press together and, become new rocks."
+  },
+  "states_of_matter": {
+    "prompt": "أنشئ فيديو عن حالات المادة",
+    "narration_asset_id": "56de19d29eea4bc3a84fd778a2d893a1",
+    "plan": {
+      "scene_pack": {
+        "id": "states_of_matter",
+        "version": "1.0.0"
+      },
+      "language": "ar",
+      "scenes": [
+        {
+          "id": "solid_lattice",
+          "kind": "solid_lattice",
+          "label": "الحالة الصلبة"
+        },
+        {
+          "id": "gas_expansion",
+          "kind": "gas_expansion",
+          "label": "الحالة الغازية"
+        }
+      ],
+      "captions_policy": {
+        "max_words_per_phrase": 6,
+        "max_phrase_seconds": 3.4,
+        "language": "ar",
+        "review_threshold": 0.72,
+        "lexicon": {}
+      },
+      "quality": {
+        "required_scenes": [
+          "solid_lattice",
+          "gas_expansion"
+        ],
+        "captions_min": 5,
+        "av_tolerance_seconds": 0.15,
+        "min_video_bitrate_bps": 500000,
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "codecs": {
+          "video": "h264",
+          "audio": "aac"
+        },
+        "loudness_target_lufs": -23.0,
+        "loudness_tolerance_lufs": 3.0,
+        "true_peak_max_dbtp": -1.0,
+        "caption_language": "ar"
+      }
+    },
+    "workflow": {
+      "id": "e34ee349714d4454a9c1f87271efe1f7",
+      "state": "completed",
+      "error": null
+    },
+    "stages": {
+      "probe": {
+        "state": "completed",
+        "runtime_seconds": 0.143,
+        "error_code": null
+      },
+      "extract_audio": {
+        "state": "completed",
+        "runtime_seconds": 0.515,
+        "error_code": null
+      },
+      "transcribe": {
+        "state": "completed",
+        "runtime_seconds": 19.815,
+        "error_code": null
+      },
+      "render_intro": {
+        "state": "completed",
+        "runtime_seconds": 22.519,
+        "error_code": null
+      },
+      "render_narrated": {
+        "state": "completed",
+        "runtime_seconds": 101.847,
+        "error_code": null
+      },
+      "concat": {
+        "state": "completed",
+        "runtime_seconds": 48.687,
+        "error_code": null
+      },
+      "validate": {
+        "state": "completed",
+        "runtime_seconds": 10.811,
+        "error_code": null
+      }
+    },
+    "ledger": {
+      "nodes": {
+        "probe": 0.143,
+        "extract_audio": 0.515,
+        "transcribe": 19.815,
+        "render_intro": 22.519,
+        "render_narrated": 101.847,
+        "concat": 48.687,
+        "validate": 10.811
+      },
+      "total_seconds": 204.337,
+      "estimated_cost_usd": 0.0069
+    },
+    "video": {
+      "bytes": 6459082,
+      "video_duration_s": 27.667,
+      "audio_duration_s": 27.665,
+      "av_diff_s": 0.002,
+      "video_bitrate": 1725143,
+      "audio_bitrate": 133215,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "decode_returncode": 0
+    },
+    "captions": {
+      "count": 7,
+      "language_confidences": [
+        0.925,
+        0.907,
+        0.919,
+        0.918,
+        0.907,
+        0.969,
+        0.924
+      ],
+      "needs_review": 0,
+      "lexicon_corrections": [],
+      "timing_method": "whisperx-attention-words",
+      "sample": [
+        {
+          "start": 0.0,
+          "end": 3.26,
+          "text": "المادة توجد في الطبيعة في حالات،",
+          "confidence": 0.925,
+          "needs_review": false
+        },
+        {
+          "start": 3.26,
+          "end": 7.0,
+          "text": "مختلفة في الحالة الصلبة،",
+          "confidence": 0.907,
+          "needs_review": false
+        }
+      ]
+    },
+    "scenes": [
+      {
+        "id": "solid_lattice",
+        "kind": "solid_lattice",
+        "start": 0.0,
+        "end": 13.46,
+        "timing_method": "cue"
+      },
+      {
+        "id": "gas_expansion",
+        "kind": "gas_expansion",
+        "start": 13.46,
+        "end": 24.636,
+        "timing_method": "cue"
+      }
+    ],
+    "gates": {
+      "total": 23,
+      "failed": [],
+      "valid": true
+    },
+    "asr_text": "المادة توجد في الطبيعة في حالات، مختلفة في الحالة الصلبة، تكون الجزيئات مرتبة في مواقع، ثابتة وفي الحالة الغازية، تتحرك الجزيئات بحرية وتملأ، الحيزة ومن الحرارة تتحول، المادة من حالة إلى أخرى."
+  }
+}

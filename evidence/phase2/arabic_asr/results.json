@@ -1,0 +1,288 @@
+{
+  "ground_truth": "دورة الماء عملية طبيعية مستمرة تحدث في الطبيعة. تبدأ حين يتبخر الماء من البحار والمحيطات بفعل حرارة الشمس. يتكثف بخار الماء في السماء على شكل سحب. ثم يسقط المطر على الأرض ويعود الماء إلى البحار.",
+  "models": {
+    "tiny": {
+      "model": "tiny",
+      "model_path": "/home/z/my-project/media-forge/models/faster-whisper-tiny",
+      "samples": {
+        "gtts_ar": {
+          "duration_s": 23.424,
+          "transcribe_s": 0.77,
+          "text": "دولة المائي عملية طبيعية مستمرة تحضف في الطبيعة. تب دأحين يتبخر المائيوم من البحاري والمحيطاتي بفالحرارة الشمسي. يتكثف بخر المائي في السمائي على شتلي سحبا. فميص كتل متروا على الأرض ويعود المائي إلى البحاري.",
+          "cer": 0.2051,
+          "wer": 0.6,
+          "word_timing": {
+            "count": 34,
+            "monotonic": true,
+            "in_bounds": true,
+            "coverage": 0.984
+          },
+          "words_sample": [
+            {
+              "start": 0.0,
+              "end": 0.68,
+              "word": " دولة"
+            },
+            {
+              "start": 0.68,
+              "end": 1.22,
+              "word": " المائي"
+            },
+            {
+              "start": 1.22,
+              "end": 1.94,
+              "word": " عملية"
+            },
+            {
+              "start": 1.94,
+              "end": 2.94,
+              "word": " طبيعية"
+            },
+            {
+              "start": 2.94,
+              "end": 4.04,
+              "word": " مستمرة"
+            },
+            {
+              "start": 4.04,
+              "end": 4.94,
+              "word": " تحضف"
+            },
+            {
+              "start": 4.94,
+              "end": 5.18,
+              "word": " في"
+            },
+            {
+              "start": 5.18,
+              "end": 5.92,
+              "word": " الطبيعة."
+            }
+          ]
+        },
+        "espeak_ar": {
+          "duration_s": 17.762,
+          "transcribe_s": 6.62,
+          "text": "أسرك المدخزة علينا جميع أبسر لنحيف كون أبسر أبسر أبسر بحق الأسر أبسر أبسر أبسر أبسر أبسر سما يستمع بردفع بردفع بردفع بردفع بردفع بردفع",
+          "cer": 0.7692,
+          "wer": 1.0,
+          "word_timing": {
+            "count": 25,
+            "monotonic": true,
+            "in_bounds": true,
+            "coverage": 0.965
+          },
+          "words_sample": [
+            {
+              "start": 0.0,
+              "end": 2.04,
+              "word": " أسرك"
+            },
+            {
+              "start": 2.04,
+              "end": 2.04,
+              "word": " المدخزة"
+            },
+            {
+              "start": 2.04,
+              "end": 2.04,
+              "word": " علينا"
+            },
+            {
+              "start": 2.04,
+              "end": 2.1,
+              "word": " جميع"
+            },
+            {
+              "start": 2.1,
+              "end": 2.34,
+              "word": " أبسر"
+            },
+            {
+              "start": 2.34,
+              "end": 3.42,
+              "word": " لنحيف"
+            },
+            {
+              "start": 3.42,
+              "end": 4.1,
+              "word": " كون"
+            },
+            {
+              "start": 4.1,
+              "end": 4.58,
+              "word": " أبسر"
+            }
+          ]
+        }
+      },
+      "srt": "/home/z/my-project/media-forge/evidence/phase2/arabic_asr/tiny_gtts.srt"
+    },
+    "base": {
+      "model": "base",
+      "model_path": "/home/z/my-project/media-forge/models/faster-whisper-base",
+      "samples": {
+        "gtts_ar": {
+          "duration_s": 23.424,
+          "transcribe_s": 1.07,
+          "text": "دورة الماء عملية طبيعية مستمرة تحدث في الطبيعة تبدأ حين يتبخر الماء من البحاري والمحطات بفال حرارة الشمسي يتكثف بخر الماء في السماع على شتل سحباً ثم يسقط المطر على الأرض ويعود الماء إلى البحاري",
+          "cer": 0.0577,
+          "wer": 0.2571,
+          "word_timing": {
+            "count": 35,
+            "monotonic": true,
+            "in_bounds": true,
+            "coverage": 0.981
+          },
+          "words_sample": [
+            {
+              "start": 0.0,
+              "end": 0.62,
+              "word": " دورة"
+            },
+            {
+              "start": 0.62,
+              "end": 1.08,
+              "word": " الماء"
+            },
+            {
+              "start": 1.08,
+              "end": 1.86,
+              "word": " عملية"
+            },
+            {
+              "start": 1.86,
+              "end": 2.9,
+              "word": " طبيعية"
+            },
+            {
+              "start": 2.9,
+              "end": 3.96,
+              "word": " مستمرة"
+            },
+            {
+              "start": 3.96,
+              "end": 4.76,
+              "word": " تحدث"
+            },
+            {
+              "start": 4.76,
+              "end": 5.04,
+              "word": " في"
+            },
+            {
+              "start": 5.04,
+              "end": 5.76,
+              "word": " الطبيعة"
+            }
+          ]
+        },
+        "espeak_ar": {
+          "duration_s": 17.762,
+          "transcribe_s": 11.02,
+          "text": "عمانة بمليانة بمي بيامسنة تحمد في ضابي با حي تحمد مي بتابا ح taken when he got the shams حي تحمد مي بتابا حي تحمد عمانة با حي تحمد عمانة با حي تحمد عمانة با",
+          "cer": 0.7436,
+          "wer": 1.0,
+          "word_timing": {
+            "count": 35,
+            "monotonic": true,
+            "in_bounds": true,
+            "coverage": 0.802
+          },
+          "words_sample": [
+            {
+              "start": 0.0,
+              "end": 0.88,
+              "word": " عمانة"
+            },
+            {
+              "start": 0.88,
+              "end": 1.42,
+              "word": " بمليانة"
+            },
+            {
+              "start": 1.42,
+              "end": 1.64,
+              "word": " بمي"
+            },
+            {
+              "start": 1.64,
+              "end": 2.44,
+              "word": " بيامسنة"
+            },
+            {
+              "start": 2.44,
+              "end": 2.96,
+              "word": " تحمد"
+            },
+            {
+              "start": 2.96,
+              "end": 3.32,
+              "word": " في"
+            },
+            {
+              "start": 3.32,
+              "end": 3.86,
+              "word": " ضابي"
+            },
+            {
+              "start": 3.86,
+              "end": 4.14,
+              "word": " با"
+            }
+          ]
+        }
+      },
+      "srt": "/home/z/my-project/media-forge/evidence/phase2/arabic_asr/base_gtts.srt"
+    }
+  },
+  "whisperx": {
+    "model": "base",
+    "model_path": "/home/z/my-project/media-forge/models/faster-whisper-base",
+    "sample": "gtts_ar",
+    "transcribe_ok": true,
+    "segments": [
+      {
+        "start": 0.031,
+        "end": 23.453,
+        "text": "دورة الماء عملية طبيعية مستمرة تحدث في الطبيعة تبدأ حين يتبخر الماء من البحاري والمحيطات بفال حرارة الشمسي يتكثف بخر الماء في السماء على شكل سهباً ثم يسقط المطر على الأرض ويعود الماء إلى البحاري"
+      }
+    ],
+    "cer": 0.0449,
+    "wer": 0.1714,
+    "srt": "/home/z/my-project/media-forge/evidence/phase2/arabic_asr/whisperx_base_gtts.srt",
+    "alignment": {
+      "ok": false,
+      "error": "The chosen align_model \"jonatasgrosman/wav2vec2-large-xlsr-53-arabic\" could not be found in huggingface (https://huggingface.co/models) or torchaudio (https://pytorch.org/audio/stable/pipelines.html#id14)"
+    }
+  },
+  "summary": {
+    "by_model": {
+      "tiny": {
+        "gtts_ar": {
+          "cer": 0.2051,
+          "wer": 0.6,
+          "words": 34
+        },
+        "espeak_ar": {
+          "cer": 0.7692,
+          "wer": 1.0,
+          "words": 25
+        }
+      },
+      "base": {
+        "gtts_ar": {
+          "cer": 0.0577,
+          "wer": 0.2571,
+          "words": 35
+        },
+        "espeak_ar": {
+          "cer": 0.7436,
+          "wer": 1.0,
+          "words": 35
+        }
+      }
+    },
+    "best": "base"
+  }
+}

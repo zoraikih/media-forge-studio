@@ -1,0 +1,243 @@
+{
+  "engine": "WhisperX",
+  "model": "small",
+  "language": "ar",
+  "duration_s": 22.86,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.78,
+      "text": "دورة الماء عملية طبيعية مستمرة تحدث في الطبيعة"
+    },
+    {
+      "start": 6.36,
+      "end": 12.72,
+      "text": "تبدأ حين يتبخر الماء من البحار والمحيطات بفعل حرارة الشمس"
+    },
+    {
+      "start": 12.72,
+      "end": 17.54,
+      "text": "يتكثف بخار الماء في السماء على شكل صحب"
+    },
+    {
+      "start": 18.24,
+      "end": 22.86,
+      "text": "ثم يسقط المطر على الأرض ويعود الماء إلى البحار"
+    }
+  ],
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.64,
+      "word": "دورة",
+      "probability": 0.961
+    },
+    {
+      "start": 0.64,
+      "end": 1.06,
+      "word": "الماء",
+      "probability": 0.914
+    },
+    {
+      "start": 1.06,
+      "end": 1.94,
+      "word": "عملية",
+      "probability": 0.944
+    },
+    {
+      "start": 1.94,
+      "end": 3.0,
+      "word": "طبيعية",
+      "probability": 0.897
+    },
+    {
+      "start": 3.0,
+      "end": 4.0,
+      "word": "مستمرة",
+      "probability": 0.909
+    },
+    {
+      "start": 4.0,
+      "end": 4.74,
+      "word": "تحدث",
+      "probability": 0.981
+    },
+    {
+      "start": 4.74,
+      "end": 5.04,
+      "word": "في",
+      "probability": 0.956
+    },
+    {
+      "start": 5.04,
+      "end": 5.78,
+      "word": "الطبيعة",
+      "probability": 0.903
+    },
+    {
+      "start": 6.28,
+      "end": 6.88,
+      "word": "تبدأ",
+      "probability": 0.879
+    },
+    {
+      "start": 6.88,
+      "end": 7.3,
+      "word": "حين",
+      "probability": 0.728
+    },
+    {
+      "start": 7.3,
+      "end": 8.02,
+      "word": "يتبخر",
+      "probability": 0.885
+    },
+    {
+      "start": 8.02,
+      "end": 8.58,
+      "word": "الماء",
+      "probability": 0.986
+    },
+    {
+      "start": 8.58,
+      "end": 8.9,
+      "word": "من",
+      "probability": 0.997
+    },
+    {
+      "start": 8.9,
+      "end": 9.58,
+      "word": "البحار",
+      "probability": 0.95
+    },
+    {
+      "start": 9.58,
+      "end": 10.74,
+      "word": "والمحيطات",
+      "probability": 0.862
+    },
+    {
+      "start": 10.74,
+      "end": 11.34,
+      "word": "بفعل",
+      "probability": 0.91
+    },
+    {
+      "start": 11.34,
+      "end": 12.12,
+      "word": "حرارة",
+      "probability": 0.99
+    },
+    {
+      "start": 12.12,
+      "end": 12.72,
+      "word": "الشمس",
+      "probability": 0.988
+    },
+    {
+      "start": 12.72,
+      "end": 14.08,
+      "word": "يتكثف",
+      "probability": 0.858
+    },
+    {
+      "start": 14.08,
+      "end": 14.66,
+      "word": "بخار",
+      "probability": 0.913
+    },
+    {
+      "start": 14.66,
+      "end": 15.18,
+      "word": "الماء",
+      "probability": 0.979
+    },
+    {
+      "start": 15.18,
+      "end": 15.48,
+      "word": "في",
+      "probability": 0.991
+    },
+    {
+      "start": 15.48,
+      "end": 16.06,
+      "word": "السماء",
+      "probability": 0.991
+    },
+    {
+      "start": 16.06,
+      "end": 16.46,
+      "word": "على",
+      "probability": 0.987
+    },
+    {
+      "start": 16.46,
+      "end": 16.98,
+      "word": "شكل",
+      "probability": 0.989
+    },
+    {
+      "start": 16.98,
+      "end": 17.54,
+      "word": "صحب",
+      "probability": 0.941
+    },
+    {
+      "start": 18.0,
+      "end": 18.6,
+      "word": "ثم",
+      "probability": 0.56
+    },
+    {
+      "start": 18.6,
+      "end": 19.12,
+      "word": "يسقط",
+      "probability": 0.959
+    },
+    {
+      "start": 19.12,
+      "end": 19.78,
+      "word": "المطر",
+      "probability": 0.829
+    },
+    {
+      "start": 19.78,
+      "end": 20.18,
+      "word": "على",
+      "probability": 0.955
+    },
+    {
+      "start": 20.18,
+      "end": 20.7,
+      "word": "الأرض",
+      "probability": 0.844
+    },
+    {
+      "start": 20.7,
+      "end": 21.36,
+      "word": "ويعود",
+      "probability": 0.936
+    },
+    {
+      "start": 21.36,
+      "end": 21.86,
+      "word": "الماء",
+      "probability": 0.994
+    },
+    {
+      "start": 21.86,
+      "end": 22.18,
+      "word": "إلى",
+      "probability": 0.961
+    },
+    {
+      "start": 22.18,
+      "end": 22.86,
+      "word": "البحار",
+      "probability": 0.989
+    }
+  ],
+  "text": "دورة الماء عملية طبيعية مستمرة تحدث في الطبيعة تبدأ حين يتبخر الماء من البحار والمحيطات بفعل حرارة الشمس يتكثف بخار الماء في السماء على شكل صحب ثم يسقط المطر على الأرض ويعود الماء إلى البحار",
+  "aligner": "faster-whisper-attention",
+  "aligner_error": "whisperx module not installed; attention timestamps used"
+}

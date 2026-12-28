@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venvs/
+*.egg-info/
+
+# Node
+node_modules/
+frontend/dist/
+validation/remotion/out/
+validation/remotion/.env
+
+# Heavy local artifacts (not part of the source or the measured evidence)
+models/
+evidence/*/pgdata/
+evidence/*/*/pgdata/
+evidence/corpus_regression/*/negative/
+validation/evidence/sample_1080p_5s.mp4
+validation/evidence/auto_editor_input.mp4
+
+# Local environment and secrets — never commit
+.env
+.env.*
+*.local
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log

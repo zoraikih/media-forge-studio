@@ -1,0 +1,16 @@
+
+> media-forge-studio@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 40 modules transformed.
+[plugin vite:reporter] 
+(!) /home/z/my-project/media-forge/frontend/src/api/client.ts is dynamically imported by /home/z/my-project/media-forge/frontend/src/App.tsx but also statically imported by /home/z/my-project/media-forge/frontend/src/App.tsx, /home/z/my-project/media-forge/frontend/src/components/JobDetail.tsx, /home/z/my-project/media-forge/frontend/src/pages/CommandCenter.tsx, /home/z/my-project/media-forge/frontend/src/pages/Dashboard.tsx, /home/z/my-project/media-forge/frontend/src/pages/Login.tsx, /home/z/my-project/media-forge/frontend/src/pages/ProjectDetail.tsx, /home/z/my-project/media-forge/frontend/src/pages/Settings.tsx, /home/z/my-project/media-forge/frontend/src/pages/WorkflowDetail.tsx, dynamic import will not move module into another chunk.
+
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB │ gzip:  0.30 kB
+dist/assets/index-CJ03sAYY.css    9.89 kB │ gzip:  2.63 kB
+dist/assets/index-g0fq6KSv.js   181.01 kB │ gzip: 56.06 kB
+✓ built in 691ms

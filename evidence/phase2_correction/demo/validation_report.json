@@ -1,0 +1,112 @@
+{
+  "valid": true,
+  "checked_at": "2026-12-27T22:16:41.067280+00:00",
+  "duration_s": 26.433333,
+  "audio_duration_s": 26.432,
+  "video_bitrate": 902802,
+  "captions": 6,
+  "scenes": [
+    "evaporation",
+    "condensation",
+    "precipitation",
+    "collection"
+  ],
+  "coverage": 0.886,
+  "checks": [
+    {
+      "check": "video_stream",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "check": "audio_stream",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "check": "video_codec",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "check": "audio_codec",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "check": "resolution",
+      "ok": true,
+      "detail": "1920x1080"
+    },
+    {
+      "check": "fps",
+      "ok": true,
+      "detail": "30/1"
+    },
+    {
+      "check": "pix_fmt",
+      "ok": true,
+      "detail": "yuv420p"
+    },
+    {
+      "check": "video_bitrate",
+      "ok": true,
+      "detail": "902802 bps (min 500000)"
+    },
+    {
+      "check": "full_decode",
+      "ok": true,
+      "detail": "rc 0, problems []"
+    },
+    {
+      "check": "av_duration_alignment",
+      "ok": true,
+      "detail": "video 26.433s, audio 26.432s, tolerance 0.15s"
+    },
+    {
+      "check": "caption_count",
+      "ok": true,
+      "detail": "6 cues (min 6)"
+    },
+    {
+      "check": "caption_timing",
+      "ok": true,
+      "detail": "monotonic=True, within_duration=True"
+    },
+    {
+      "check": "arabic_captions",
+      "ok": true,
+      "detail": "Arabic characters present"
+    },
+    {
+      "check": "required_scenes",
+      "ok": true,
+      "detail": "kinds=['collection', 'condensation', 'evaporation', 'precipitation'], required=['evaporation', 'condensation', 'precipitation', 'collection']"
+    },
+    {
+      "check": "scene_timing",
+      "ok": true,
+      "detail": "coverage=0.89, in_bounds=True"
+    },
+    {
+      "check": "frame_variation",
+      "ok": true,
+      "detail": "max mean abs diff 27.674"
+    },
+    {
+      "check": "caption_rendering",
+      "ok": true,
+      "detail": "caption-area stddev 23.534"
+    },
+    {
+      "check": "arabic_font",
+      "ok": true,
+      "detail": "DejaVu Sans available"
+    },
+    {
+      "check": "artifact_integrity",
+      "ok": true,
+      "detail": "3481309 bytes, sha256 5ed3cc52b87e5c13..."
+    }
+  ]
+}

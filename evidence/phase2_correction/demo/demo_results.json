@@ -1,0 +1,455 @@
+{
+  "environment": {
+    "database": "PostgreSQL (pgserver)",
+    "api": "uvicorn",
+    "worker": "python -m app.worker",
+    "auth": "token + admin session (single-user first)"
+  },
+  "project": {
+    "id": "20f1d5092010495d8ffe9623bab0810f",
+    "name": "Arabic Water Cycle Explainer"
+  },
+  "asset": {
+    "id": "e2349570a2fc4b77a18145d18ce5d146",
+    "name": "water_cycle_narration.wav",
+    "kind": "audio"
+  },
+  "prompt": "Create a 30-second Arabic educational video about the water cycle with Arabic captions and a 3D intro.",
+  "workflow": {
+    "id": "27a50e74a182423e891a60e7cc2c02b8",
+    "state": "completed",
+    "source": "ai",
+    "model": "glm-4-plus",
+    "template": "narrated_video",
+    "scene_source": "canonical",
+    "plan_scenes": [
+      "evaporation",
+      "condensation",
+      "precipitation",
+      "collection"
+    ],
+    "nodes": {
+      "probe": {
+        "state": "completed",
+        "job_id": "c0f369a925b6430cb6294575c2c80f8b",
+        "outputs": [],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "extract_audio": {
+        "state": "completed",
+        "job_id": "02eaf430e2f546b495b457f276f75932",
+        "outputs": [
+          "d94fa7318b594a219ffde9dcf43f9f7f"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "transcribe": {
+        "state": "completed",
+        "job_id": "cfd521685e614d158dc5f9047cf2b670",
+        "outputs": [
+          "d7fb69c115744e368fc1911aebb258de",
+          "68e033a35e8946bc8b2451304caa3d1e"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "render_intro": {
+        "state": "completed",
+        "job_id": "5830ec55462b480a8da150352aa936d8",
+        "outputs": [
+          "c774f92440394048aa58b69e8a69c303"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "render_narrated": {
+        "state": "completed",
+        "job_id": "cce7856c251d43ffa8821261c148bc36",
+        "outputs": [
+          "45816b0dae7146e4b771ef00926fbcbd",
+          "142707e469764b8fa79fd6a5c181fddf",
+          "5e38a4c79ab6435481aeed571ba98309"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "concat": {
+        "state": "completed",
+        "job_id": "8916e6311bea43e5bf1e0bbce8594ee1",
+        "outputs": [
+          "e8b71173c1554fc88542b229908f6b1e"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      },
+      "validate": {
+        "state": "completed",
+        "job_id": "f16707c09c084db0bdc075d03c4e57f9",
+        "outputs": [
+          "835903ffbfaf4a43933d7e8d2549b904"
+        ],
+        "job_state": "completed",
+        "job_error_code": null,
+        "job_error_message": null
+      }
+    },
+    "plan_nodes": 7
+  },
+  "stages": {
+    "probe": {
+      "state": "completed",
+      "started_at": "2026-12-27T22:14:27.552911Z",
+      "finished_at": "2026-12-27T22:14:27.663996Z",
+      "duration_s": 0.1,
+      "error_code": null
+    },
+    "extract_audio": {
+      "state": "completed",
+      "started_at": "2026-12-27T22:14:48.025218Z",
+      "finished_at": "2026-12-27T22:14:48.539378Z",
+      "duration_s": 0.5,
+      "error_code": null
+    },
+    "transcribe": {
+      "state": "completed",
+      "started_at": "2026-12-27T22:14:48.555523Z",
+      "finished_at": "2026-12-27T22:15:10.400447Z",
+      "duration_s": 21.8,
+      "error_code": null
+    },
+    "render_intro": {
+      "state": "completed",
+      "started_at": "2026-12-27T22:14:27.963229Z",
+      "finished_at": "2026-12-27T22:14:47.913704Z",
+      "duration_s": 20.0,
+      "error_code": null
+    },
+    "render_narrated": {
+      "state": "completed",
+      "started_at": "2026-12-27T22:15:10.410722Z",
+      "finished_at": "2026-12-27T22:16:13.760397Z",
+      "duration_s": 63.3,
+      "error_code": null
+    },
+    "concat": {
+      "state": "completed",
+      "started_at": "2026-12-27T22:16:13.872044Z",
+      "finished_at": "2026-12-27T22:16:37.285476Z",
+      "duration_s": 23.4,
+      "error_code": null
+    },
+    "validate": {
+      "state": "completed",
+      "started_at": "2026-12-27T22:16:37.396811Z",
+      "finished_at": "2026-12-27T22:16:41.071468Z",
+      "duration_s": 3.7,
+      "error_code": null
+    }
+  },
+  "captions": {
+    "count": 6,
+    "timing_method": "whisperx-attention-words",
+    "srt_bytes": 555
+  },
+  "scenes": [
+    {
+      "id": "evaporation",
+      "kind": "evaporation",
+      "label": "التبخر",
+      "start": 0.0,
+      "end": 12.72,
+      "timing_method": "cue"
+    },
+    {
+      "id": "condensation",
+      "kind": "condensation",
+      "label": "التكاثف",
+      "start": 12.72,
+      "end": 18.6,
+      "timing_method": "cue"
+    },
+    {
+      "id": "precipitation",
+      "kind": "precipitation",
+      "label": "التساقط",
+      "start": 18.6,
+      "end": 20.7,
+      "timing_method": "cue"
+    },
+    {
+      "id": "collection",
+      "kind": "collection",
+      "label": "التجميع",
+      "start": 20.7,
+      "end": 23.424,
+      "timing_method": "cue"
+    }
+  ],
+  "deliverable": {
+    "video_asset_id": "e8b71173c1554fc88542b229908f6b1e",
+    "srt_asset_id": "142707e469764b8fa79fd6a5c181fddf",
+    "captions_scenes_asset_id": "5e38a4c79ab6435481aeed571ba98309",
+    "validation": {
+      "valid": true,
+      "checked_at": "2026-12-27T22:16:41.067280+00:00",
+      "duration_s": 26.433333,
+      "audio_duration_s": 26.432,
+      "video_bitrate": 902802,
+      "captions": 6,
+      "scenes": [
+        "evaporation",
+        "condensation",
+        "precipitation",
+        "collection"
+      ],
+      "coverage": 0.886,
+      "checks": [
+        {
+          "check": "video_stream",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "check": "audio_stream",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "check": "video_codec",
+          "ok": true,
+          "detail": "h264"
+        },
+        {
+          "check": "audio_codec",
+          "ok": true,
+          "detail": "aac"
+        },
+        {
+          "check": "resolution",
+          "ok": true,
+          "detail": "1920x1080"
+        },
+        {
+          "check": "fps",
+          "ok": true,
+          "detail": "30/1"
+        },
+        {
+          "check": "pix_fmt",
+          "ok": true,
+          "detail": "yuv420p"
+        },
+        {
+          "check": "video_bitrate",
+          "ok": true,
+          "detail": "902802 bps (min 500000)"
+        },
+        {
+          "check": "full_decode",
+          "ok": true,
+          "detail": "rc 0, problems []"
+        },
+        {
+          "check": "av_duration_alignment",
+          "ok": true,
+          "detail": "video 26.433s, audio 26.432s, tolerance 0.15s"
+        },
+        {
+          "check": "caption_count",
+          "ok": true,
+          "detail": "6 cues (min 6)"
+        },
+        {
+          "check": "caption_timing",
+          "ok": true,
+          "detail": "monotonic=True, within_duration=True"
+        },
+        {
+          "check": "arabic_captions",
+          "ok": true,
+          "detail": "Arabic characters present"
+        },
+        {
+          "check": "required_scenes",
+          "ok": true,
+          "detail": "kinds=['collection', 'condensation', 'evaporation', 'precipitation'], required=['evaporation', 'condensation', 'precipitation', 'collection']"
+        },
+        {
+          "check": "scene_timing",
+          "ok": true,
+          "detail": "coverage=0.89, in_bounds=True"
+        },
+        {
+          "check": "frame_variation",
+          "ok": true,
+          "detail": "max mean abs diff 27.674"
+        },
+        {
+          "check": "caption_rendering",
+          "ok": true,
+          "detail": "caption-area stddev 23.534"
+        },
+        {
+          "check": "arabic_font",
+          "ok": true,
+          "detail": "DejaVu Sans available"
+        },
+        {
+          "check": "artifact_integrity",
+          "ok": true,
+          "detail": "3481309 bytes, sha256 5ed3cc52b87e5c13..."
+        }
+      ]
+    },
+    "video_bytes": 3481309,
+    "duration_s": "26.433333",
+    "video_duration_s": 26.433333,
+    "audio_duration_s": 26.432,
+    "av_diff_s": 0.001,
+    "video_bitrate": 902802,
+    "audio_bitrate": 141480,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "duration": "26.433333",
+        "bit_rate": "902802"
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "width": null,
+        "height": null,
+        "duration": "26.432000",
+        "bit_rate": "141480"
+      }
+    ],
+    "decode_returncode": 0,
+    "decode_problems": [],
+    "frames": {
+      "intro": {
+        "stddev": [
+          36.4,
+          33.8,
+          27.3
+        ],
+        "unique_colors": 568
+      },
+      "caption": {
+        "stddev": [
+          32.9,
+          27.4,
+          19.2
+        ],
+        "unique_colors": 1623
+      },
+      "caption_late": {
+        "stddev": [
+          53.8,
+          50.6,
+          49.1
+        ],
+        "unique_colors": 895
+      }
+    },
+    "scene_frames": {
+      "evaporation": {
+        "second": 9.36,
+        "kind": "evaporation",
+        "label": "التبخر",
+        "stddev": [
+          32.9,
+          27.4,
+          19.3
+        ],
+        "unique_colors": 1657
+      },
+      "condensation": {
+        "second": 18.66,
+        "kind": "condensation",
+        "label": "التكاثف",
+        "stddev": [
+          53.9,
+          50.7,
+          49.2
+        ],
+        "unique_colors": 990
+      },
+      "precipitation": {
+        "second": 22.65,
+        "kind": "precipitation",
+        "label": "التساقط",
+        "stddev": [
+          20.0,
+          23.1,
+          22.2
+        ],
+        "unique_colors": 1010
+      },
+      "collection": {
+        "second": 25.06,
+        "kind": "collection",
+        "label": "التجميع",
+        "stddev": [
+          7.8,
+          17.6,
+          15.6
+        ],
+        "unique_colors": 1007
+      }
+    },
+    "ssim_vs_source": {
+      "intro": {
+        "ssim": 0.999911,
+        "returncode": 0
+      },
+      "narration": {
+        "ssim": 0.997212,
+        "returncode": 0
+      }
+    }
+  },
+  "screenshots": [
+    {
+      "file": "login_desktop_1280x900.png",
+      "url": "http://127.0.0.1:5173/",
+      "bytes": 344904
+    },
+    {
+      "file": "command_center_1280x900.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2#/command",
+      "bytes": 71125
+    },
+    {
+      "file": "workflow_proposed_1280x900.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2#/workflows/27a50e74a182423e891a60e7cc2c02b8",
+      "bytes": 100678
+    },
+    {
+      "file": "workflow_completed_1280x900.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2#/workflows/27a50e74a182423e891a60e7cc2c02b8",
+      "bytes": 104422
+    },
+    {
+      "file": "workflow_completed_tablet_768x1024.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2#/workflows/27a50e74a182423e891a60e7cc2c02b8",
+      "bytes": 90642
+    },
+    {
+      "file": "workflow_preview_tall_1280x2000.png",
+      "url": "http://127.0.0.1:5173/?token=demo-token-phase2#/workflows/27a50e74a182423e891a60e7cc2c02b8",
+      "bytes": 145127
+    }
+  ],
+  "verdict": true
+}

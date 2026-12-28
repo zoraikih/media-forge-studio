@@ -1,0 +1,101 @@
+{
+  "timing_method": "whisperx-attention-words",
+  "words": 44,
+  "audio_duration_s": 24.04,
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 2.84,
+      "text": "The rock cycle describes how rocks,",
+      "confidence": 0.977,
+      "needs_review": false
+    },
+    {
+      "start": 2.84,
+      "end": 6.52,
+      "text": "change over millions of years. Deep,",
+      "confidence": 0.995,
+      "needs_review": false
+    },
+    {
+      "start": 6.52,
+      "end": 9.96,
+      "text": "underground, magma cools and hardens,",
+      "confidence": 0.985,
+      "needs_review": false
+    },
+    {
+      "start": 9.96,
+      "end": 13.24,
+      "text": "into solid rock. On the surface,",
+      "confidence": 0.997,
+      "needs_review": false
+    },
+    {
+      "start": 13.92,
+      "end": 16.34,
+      "text": "wind and water break rocks into,",
+      "confidence": 0.995,
+      "needs_review": false
+    },
+    {
+      "start": 16.34,
+      "end": 19.76,
+      "text": "small pieces of sediment. Over time,",
+      "confidence": 0.997,
+      "needs_review": false
+    },
+    {
+      "start": 20.34,
+      "end": 22.84,
+      "text": "layers of sediment press together and,",
+      "confidence": 0.992,
+      "needs_review": false
+    },
+    {
+      "start": 22.84,
+      "end": 23.94,
+      "text": "become new rocks.",
+      "confidence": 0.988,
+      "needs_review": false
+    }
+  ],
+  "scenes": [
+    {
+      "id": "magma_cooling",
+      "kind": "magma_cooling",
+      "label": "Magma cooling",
+      "cues": [
+        "magma"
+      ],
+      "start": 0.0,
+      "end": 17.62,
+      "timing_method": "cue"
+    },
+    {
+      "id": "sediment_layering",
+      "kind": "sediment_layering",
+      "label": "Sediment layering",
+      "cues": [
+        "sediment"
+      ],
+      "start": 17.62,
+      "end": 24.04,
+      "timing_method": "cue"
+    }
+  ],
+  "render_seconds": 60.765,
+  "determinism": {
+    "frames_equal": true,
+    "checked": true,
+    "frame": 90,
+    "sha256_1": "b573be76b99eb136",
+    "sha256_2": "b573be76b99eb136"
+  },
+  "review": {
+    "threshold": 0.72,
+    "needs_review": [],
+    "reviewed_by": null
+  },
+  "lexicon_corrections": []
+}

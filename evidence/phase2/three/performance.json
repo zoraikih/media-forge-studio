@@ -1,0 +1,191 @@
+{
+  "measurements": [
+    {
+      "composition": "ThreeValidation",
+      "label": "torus-knot material scene",
+      "resolution": "1920x1080",
+      "scale": "1",
+      "exit_code": 0,
+      "wall_seconds": 24.06,
+      "cpu_seconds": 10.62,
+      "max_rss_mb": 937.8,
+      "output_bytes": 599565,
+      "duration_s": "3.000000",
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "output": "ThreeValidation_scale1.mp4",
+      "ok": true
+    },
+    {
+      "composition": "SolarSystemScene",
+      "label": "solar system with orbiting planets and stars",
+      "resolution": "1920x1080",
+      "scale": "1",
+      "exit_code": 0,
+      "wall_seconds": 12.42,
+      "cpu_seconds": 7.2,
+      "max_rss_mb": 857.5,
+      "output_bytes": 55546,
+      "duration_s": "3.000000",
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "output": "SolarSystemScene_scale1.mp4",
+      "ok": true
+    },
+    {
+      "composition": "MaterialScene",
+      "label": "PBR materials with colored lights",
+      "resolution": "1920x1080",
+      "scale": "1",
+      "exit_code": 0,
+      "wall_seconds": 27.65,
+      "cpu_seconds": 8.64,
+      "max_rss_mb": 860.3,
+      "output_bytes": 189100,
+      "duration_s": "3.000000",
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "output": "MaterialScene_scale1.mp4",
+      "ok": true
+    },
+    {
+      "composition": "ParticlesScene",
+      "label": "icosahedron with two particle clouds",
+      "resolution": "1920x1080",
+      "scale": "1",
+      "exit_code": 0,
+      "wall_seconds": 15.69,
+      "cpu_seconds": 12.37,
+      "max_rss_mb": 860.3,
+      "output_bytes": 2457978,
+      "duration_s": "3.000000",
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "output": "ParticlesScene_scale1.mp4",
+      "ok": true
+    },
+    {
+      "composition": "ThreeValidation",
+      "label": "torus-knot at half scale (resolution comparison)",
+      "resolution": "960x540",
+      "scale": "0.5",
+      "exit_code": 0,
+      "wall_seconds": 19.12,
+      "cpu_seconds": 6.64,
+      "max_rss_mb": 861.2,
+      "output_bytes": 222469,
+      "duration_s": "3.000000",
+      "streams": [
+        {
+          "type": "video",
+          "codec": "h264",
+          "width": 960,
+          "height": 540
+        }
+      ],
+      "output": "ThreeValidation_scale0.5.mp4",
+      "ok": true
+    }
+  ],
+  "frames": {
+    "ThreeValidation_1": {
+      "mean": [
+        7.7,
+        27.8,
+        32.2
+      ],
+      "stddev": [
+        16.4,
+        50.0,
+        54.6
+      ],
+      "unique": 1669,
+      "blank": false
+    },
+    "SolarSystemScene_1": {
+      "mean": [
+        6.1,
+        5.4,
+        3.3
+      ],
+      "stddev": [
+        35.5,
+        30.9,
+        19.2
+      ],
+      "unique": 185,
+      "blank": false
+    },
+    "MaterialScene_1": {
+      "mean": [
+        27.0,
+        29.6,
+        36.6
+      ],
+      "stddev": [
+        47.5,
+        41.8,
+        40.8
+      ],
+      "unique": 1838,
+      "blank": false
+    },
+    "ParticlesScene_1": {
+      "mean": [
+        2.6,
+        2.7,
+        2.8
+      ],
+      "stddev": [
+        6.6,
+        6.8,
+        7.0
+      ],
+      "unique": 480,
+      "blank": false
+    },
+    "ThreeValidation_0.5": {
+      "mean": [
+        7.7,
+        27.7,
+        32.3
+      ],
+      "stddev": [
+        16.4,
+        50.0,
+        54.6
+      ],
+      "unique": 1784,
+      "blank": false
+    }
+  },
+  "notes": [
+    "Renders used --gl=swangle (SwiftShader software WebGL) on 2 vCPU; ANGLE failed to create a context on this host.",
+    "Peak RSS includes Node, Remotion bundler and Chrome Headless Shell, not just the renderer.",
+    "All renders are 90 frames at 30 fps (3.0 s), H.264."
+  ]
+}
